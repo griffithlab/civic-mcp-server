@@ -9785,6 +9785,39 @@
     "tubb3 expression": [
         "tubb3 expression"
     ],
+    "fgfr3 k650e": [
+        "ach k652e",
+        "ach lys650glu",
+        "ach lys652glu",
+        "ach rs78311289",
+        "ach tdii",
+        "cd333 k652e",
+        "cd333 lys650glu",
+        "cd333 lys652glu",
+        "cd333 rs78311289",
+        "cd333 tdii",
+        "cek2 k652e",
+        "cek2 lys650glu",
+        "cek2 lys652glu",
+        "cek2 rs78311289",
+        "cek2 tdii",
+        "fgfr3 k650e",
+        "fgfr3 k652e",
+        "fgfr3 lys650glu",
+        "fgfr3 lys652glu",
+        "fgfr3 rs78311289",
+        "fgfr3 tdii",
+        "hsfgfr3ex k652e",
+        "hsfgfr3ex lys650glu",
+        "hsfgfr3ex lys652glu",
+        "hsfgfr3ex rs78311289",
+        "hsfgfr3ex tdii",
+        "jtk4 k652e",
+        "jtk4 lys650glu",
+        "jtk4 lys652glu",
+        "jtk4 rs78311289",
+        "jtk4 tdii"
+    ],
     "erbb2 d769y": [
         "c-erb-2 asp739tyr",
         "c-erb-2 asp754tyr",
@@ -10576,39 +10609,6 @@
         "scfr lys642glu",
         "scfr rs121913512"
     ],
-    "fgfr3 k650e": [
-        "ach k652e",
-        "ach lys650glu",
-        "ach lys652glu",
-        "ach rs78311289",
-        "ach tdii",
-        "cd333 k652e",
-        "cd333 lys650glu",
-        "cd333 lys652glu",
-        "cd333 rs78311289",
-        "cd333 tdii",
-        "cek2 k652e",
-        "cek2 lys650glu",
-        "cek2 lys652glu",
-        "cek2 rs78311289",
-        "cek2 tdii",
-        "fgfr3 k650e",
-        "fgfr3 k652e",
-        "fgfr3 lys650glu",
-        "fgfr3 lys652glu",
-        "fgfr3 rs78311289",
-        "fgfr3 tdii",
-        "hsfgfr3ex k652e",
-        "hsfgfr3ex lys650glu",
-        "hsfgfr3ex lys652glu",
-        "hsfgfr3ex rs78311289",
-        "hsfgfr3ex tdii",
-        "jtk4 k652e",
-        "jtk4 lys650glu",
-        "jtk4 lys652glu",
-        "jtk4 rs78311289",
-        "jtk4 tdii"
-    ],
     "egfr d770_n771insgl": [
         "egfr d770_n771insgl",
         "egfr rs397517111",
@@ -11284,6 +11284,27 @@
     ],
     "pik3ca k966e": [
         "pik3ca k966e"
+    ],
+    "fgfr3 a391e": [
+        "ach a393e",
+        "ach ala391glu",
+        "ach ala393glu",
+        "cd333 a393e",
+        "cd333 ala391glu",
+        "cd333 ala393glu",
+        "cek2 a393e",
+        "cek2 ala391glu",
+        "cek2 ala393glu",
+        "fgfr3 a391e",
+        "fgfr3 a393e",
+        "fgfr3 ala391glu",
+        "fgfr3 ala393glu",
+        "hsfgfr3ex a393e",
+        "hsfgfr3ex ala391glu",
+        "hsfgfr3ex ala393glu",
+        "jtk4 a393e",
+        "jtk4 ala391glu",
+        "jtk4 ala393glu"
     ],
     "scp2::ntrk1": [
         "scp2-ntrk1",
@@ -14400,6 +14421,27 @@
     "tp53 g266e": [
         "tp53 g266e"
     ],
+    "fgfr3 k508m": [
+        "ach k510m",
+        "ach lys508met",
+        "ach lys510met",
+        "cd333 k510m",
+        "cd333 lys508met",
+        "cd333 lys510met",
+        "cek2 k510m",
+        "cek2 lys508met",
+        "cek2 lys510met",
+        "fgfr3 k508m",
+        "fgfr3 k510m",
+        "fgfr3 lys508met",
+        "fgfr3 lys510met",
+        "hsfgfr3ex k510m",
+        "hsfgfr3ex lys508met",
+        "hsfgfr3ex lys510met",
+        "jtk4 k510m",
+        "jtk4 lys508met",
+        "jtk4 lys510met"
+    ],
     "alk s1206y": [
         "alk rs1057519782",
         "alk s1206y",
@@ -17192,27 +17234,6 @@
         "jtk4 lys651gln",
         "jtk4 lys652gln"
     ],
-    "fgfr3 a391e": [
-        "ach a393e",
-        "ach ala391glu",
-        "ach ala393glu",
-        "cd333 a393e",
-        "cd333 ala391glu",
-        "cd333 ala393glu",
-        "cek2 a393e",
-        "cek2 ala391glu",
-        "cek2 ala393glu",
-        "fgfr3 a391e",
-        "fgfr3 a393e",
-        "fgfr3 ala391glu",
-        "fgfr3 ala393glu",
-        "hsfgfr3ex a393e",
-        "hsfgfr3ex ala391glu",
-        "hsfgfr3ex ala393glu",
-        "jtk4 a393e",
-        "jtk4 ala391glu",
-        "jtk4 ala393glu"
-    ],
     "fgfr3 a500t": [
         "ach a502t",
         "ach ala500thr",
@@ -18862,6 +18883,15 @@
     ],
     "tp53 loss": [
         "tp53 loss"
+    ],
+    "fgfr3 p449s": [
+        "ach p451s",
+        "cd333 p451s",
+        "cek2 p451s",
+        "fgfr3 p449s",
+        "fgfr3 p451s",
+        "hsfgfr3ex p451s",
+        "jtk4 p451s"
     ],
     "mmp1": [
         "clg",
@@ -20939,27 +20969,6 @@
         "fgfr3 ser187tyr",
         "hsfgfr3ex ser187tyr",
         "jtk4 ser187tyr"
-    ],
-    "fgfr3 k508m": [
-        "ach k510m",
-        "ach lys508met",
-        "ach lys510met",
-        "cd333 k510m",
-        "cd333 lys508met",
-        "cd333 lys510met",
-        "cek2 k510m",
-        "cek2 lys508met",
-        "cek2 lys510met",
-        "fgfr3 k508m",
-        "fgfr3 k510m",
-        "fgfr3 lys508met",
-        "fgfr3 lys510met",
-        "hsfgfr3ex k510m",
-        "hsfgfr3ex lys508met",
-        "hsfgfr3ex lys510met",
-        "jtk4 k510m",
-        "jtk4 lys508met",
-        "jtk4 lys510met"
     ],
     "klf5": [
         "bteb2",
@@ -37230,15 +37239,6 @@
     ],
     "epcam c.556\u2010490_*8438del": [
         "epcam c.556\u2010490_*8438del"
-    ],
-    "fgfr3 p449s": [
-        "ach p451s",
-        "cd333 p451s",
-        "cek2 p451s",
-        "fgfr3 p449s",
-        "fgfr3 p451s",
-        "hsfgfr3ex p451s",
-        "jtk4 p451s"
     ],
     "fgfr3 v57m": [
         "fgfr3 v57m"
