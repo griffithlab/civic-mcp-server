@@ -11306,6 +11306,27 @@
         "jtk4 ala391glu",
         "jtk4 ala393glu"
     ],
+    "fgfr3 k508m": [
+        "ach k510m",
+        "ach lys508met",
+        "ach lys510met",
+        "cd333 k510m",
+        "cd333 lys508met",
+        "cd333 lys510met",
+        "cek2 k510m",
+        "cek2 lys508met",
+        "cek2 lys510met",
+        "fgfr3 k508m",
+        "fgfr3 k510m",
+        "fgfr3 lys508met",
+        "fgfr3 lys510met",
+        "hsfgfr3ex k510m",
+        "hsfgfr3ex lys508met",
+        "hsfgfr3ex lys510met",
+        "jtk4 k510m",
+        "jtk4 lys508met",
+        "jtk4 lys510met"
+    ],
     "scp2::ntrk1": [
         "scp2-ntrk1",
         "scp2::ntrk1",
@@ -13995,7 +14016,8 @@
         "pdgfr-1",
         "pdgfr1",
         "pdgfrb",
-        "pentt"
+        "pentt",
+        "pfbc4"
     ],
     "pdgfrb overexpression": [
         "pdgfrb overexpression"
@@ -14420,27 +14442,6 @@
     ],
     "tp53 g266e": [
         "tp53 g266e"
-    ],
-    "fgfr3 k508m": [
-        "ach k510m",
-        "ach lys508met",
-        "ach lys510met",
-        "cd333 k510m",
-        "cd333 lys508met",
-        "cd333 lys510met",
-        "cek2 k510m",
-        "cek2 lys508met",
-        "cek2 lys510met",
-        "fgfr3 k508m",
-        "fgfr3 k510m",
-        "fgfr3 lys508met",
-        "fgfr3 lys510met",
-        "hsfgfr3ex k510m",
-        "hsfgfr3ex lys508met",
-        "hsfgfr3ex lys510met",
-        "jtk4 k510m",
-        "jtk4 lys508met",
-        "jtk4 lys510met"
     ],
     "alk s1206y": [
         "alk rs1057519782",
@@ -34963,6 +34964,7 @@
         "pdgf-2",
         "pdgf2",
         "pdgfb",
+        "pfbc5",
         "sis",
         "ssv"
     ],
@@ -39541,7 +39543,8 @@
         "pdgfr1 cys843gly",
         "pdgfrb c843g",
         "pdgfrb cys843gly",
-        "pentt cys843gly"
+        "pentt cys843gly",
+        "pfbc4 cys843gly"
     ],
     "egfr::fgfr1": [
         "egfr-fgfr1",
