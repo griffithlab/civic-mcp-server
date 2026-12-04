@@ -2221,6 +2221,21 @@
         "nedsdv rs121913412",
         "nedsdv thr41ala"
     ],
+    "fgfr3 r248c": [
+        "ach arg248cys",
+        "ach rs121913482",
+        "cd333 arg248cys",
+        "cd333 rs121913482",
+        "cek2 arg248cys",
+        "cek2 rs121913482",
+        "fgfr3 arg248cys",
+        "fgfr3 r248c",
+        "fgfr3 rs121913482",
+        "hsfgfr3ex arg248cys",
+        "hsfgfr3ex rs121913482",
+        "jtk4 arg248cys",
+        "jtk4 rs121913482"
+    ],
     "ctnnb1 exon 3 mutation": [
         "ctnnb1 exon 3 mutation"
     ],
@@ -4122,6 +4137,33 @@
     "ccne1 amplification": [
         "ccne1 amplification"
     ],
+    "fgfr3 y373c": [
+        "ach rs121913485",
+        "ach tyr373cys",
+        "ach tyr375cys",
+        "ach y375c",
+        "cd333 rs121913485",
+        "cd333 tyr373cys",
+        "cd333 tyr375cys",
+        "cd333 y375c",
+        "cek2 rs121913485",
+        "cek2 tyr373cys",
+        "cek2 tyr375cys",
+        "cek2 y375c",
+        "fgfr3 rs121913485",
+        "fgfr3 tyr373cys",
+        "fgfr3 tyr375cys",
+        "fgfr3 y373c",
+        "fgfr3 y375c",
+        "hsfgfr3ex rs121913485",
+        "hsfgfr3ex tyr373cys",
+        "hsfgfr3ex tyr375cys",
+        "hsfgfr3ex y375c",
+        "jtk4 rs121913485",
+        "jtk4 tyr373cys",
+        "jtk4 tyr375cys",
+        "jtk4 y375c"
+    ],
     "h3c2": [
         "h3/l",
         "h3c2",
@@ -4560,33 +4602,6 @@
     ],
     "braf d594k": [
         "braf d594k"
-    ],
-    "fgfr3 y373c": [
-        "ach rs121913485",
-        "ach tyr373cys",
-        "ach tyr375cys",
-        "ach y375c",
-        "cd333 rs121913485",
-        "cd333 tyr373cys",
-        "cd333 tyr375cys",
-        "cd333 y375c",
-        "cek2 rs121913485",
-        "cek2 tyr373cys",
-        "cek2 tyr375cys",
-        "cek2 y375c",
-        "fgfr3 rs121913485",
-        "fgfr3 tyr373cys",
-        "fgfr3 tyr375cys",
-        "fgfr3 y373c",
-        "fgfr3 y375c",
-        "hsfgfr3ex rs121913485",
-        "hsfgfr3ex tyr373cys",
-        "hsfgfr3ex tyr375cys",
-        "hsfgfr3ex y375c",
-        "jtk4 rs121913485",
-        "jtk4 tyr373cys",
-        "jtk4 tyr375cys",
-        "jtk4 y375c"
     ],
     "ercc1 underexpression": [
         "ercc1 underexpression"
@@ -9818,6 +9833,27 @@
         "jtk4 rs78311289",
         "jtk4 tdii"
     ],
+    "fgfr3 k508m": [
+        "ach k510m",
+        "ach lys508met",
+        "ach lys510met",
+        "cd333 k510m",
+        "cd333 lys508met",
+        "cd333 lys510met",
+        "cek2 k510m",
+        "cek2 lys508met",
+        "cek2 lys510met",
+        "fgfr3 k508m",
+        "fgfr3 k510m",
+        "fgfr3 lys508met",
+        "fgfr3 lys510met",
+        "hsfgfr3ex k510m",
+        "hsfgfr3ex lys508met",
+        "hsfgfr3ex lys510met",
+        "jtk4 k510m",
+        "jtk4 lys508met",
+        "jtk4 lys510met"
+    ],
     "erbb2 d769y": [
         "c-erb-2 asp739tyr",
         "c-erb-2 asp754tyr",
@@ -11306,27 +11342,6 @@
         "jtk4 ala391glu",
         "jtk4 ala393glu"
     ],
-    "fgfr3 k508m": [
-        "ach k510m",
-        "ach lys508met",
-        "ach lys510met",
-        "cd333 k510m",
-        "cd333 lys508met",
-        "cd333 lys510met",
-        "cek2 k510m",
-        "cek2 lys508met",
-        "cek2 lys510met",
-        "fgfr3 k508m",
-        "fgfr3 k510m",
-        "fgfr3 lys508met",
-        "fgfr3 lys510met",
-        "hsfgfr3ex k510m",
-        "hsfgfr3ex lys508met",
-        "hsfgfr3ex lys510met",
-        "jtk4 k510m",
-        "jtk4 lys508met",
-        "jtk4 lys510met"
-    ],
     "scp2::ntrk1": [
         "scp2-ntrk1",
         "scp2::ntrk1",
@@ -11842,21 +11857,6 @@
         "pbt d812e",
         "scfr asp816glu",
         "scfr d812e"
-    ],
-    "fgfr3 r248c": [
-        "ach arg248cys",
-        "ach rs121913482",
-        "cd333 arg248cys",
-        "cd333 rs121913482",
-        "cek2 arg248cys",
-        "cek2 rs121913482",
-        "fgfr3 arg248cys",
-        "fgfr3 r248c",
-        "fgfr3 rs121913482",
-        "hsfgfr3ex arg248cys",
-        "hsfgfr3ex rs121913482",
-        "jtk4 arg248cys",
-        "jtk4 rs121913482"
     ],
     "abcb1 overexpression": [
         "abcb1 overexpression"
