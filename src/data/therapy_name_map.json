@@ -1797,22 +1797,17 @@
         "dimate",
         "dimethyl ampal thiolester"
     ],
+    "alk inhibitor aqua07": [
+        "alk inhibitor aqua07",
+        "aqua 07",
+        "aqua-07",
+        "aqua07"
+    ],
     "alk inhibitor asp3026": [
         "alk inhibitor asp3026",
         "asp-3026",
         "asp3026",
         "n2-[2-methoxy-4-[4-(4-methyl-1-piperazinyl)-1-piperidinyl]phenyl]-n4-[2-[(1-methylethyl)sulfonyl]phenyl]-1,3,5-triazine-2,4-diamine"
-    ],
-    "alk inhibitor nvl-655": [
-        "alk inhibitor nuv-655",
-        "alk inhibitor nvl-655",
-        "neladalkib",
-        "nuv 655",
-        "nuv-655",
-        "nuv655",
-        "nvl 655",
-        "nvl-655",
-        "nvl655"
     ],
     "alk inhibitor plb 1003": [
         "alk inhibitor plb 1003",
@@ -2842,6 +2837,13 @@
     "ablative endocrine surgery": [
         "ablative endocrine surgery"
     ],
+    "ablative radiation therapy": [
+        "ablative radiation therapy",
+        "ablative radiotherapy",
+        "ablative-intent radiation therapy",
+        "ablative-intent radiotherapy",
+        "ablative-intent rt"
+    ],
     "ablukast": [
         "ablukast"
     ],
@@ -2957,6 +2959,16 @@
         "acalabrutinib regimen",
         "calquence regimen"
     ],
+    "acalabrutinib/bendamustine/rituximab and hyaluronidase regimen": [
+        "acalabrutinib-bendamustine-rituximab and hyaluronidase",
+        "acalabrutinib/bendamustine plus rituximab and hyaluronidase",
+        "acalabrutinib/bendamustine/rituximab and human hyaluronidase",
+        "acalabrutinib/bendamustine/rituximab and hyaluronidase",
+        "acalabrutinib/bendamustine/rituximab and hyaluronidase human",
+        "acalabrutinib/bendamustine/rituximab and hyaluronidase regimen",
+        "calquence/bendamustine/rituxan hycela",
+        "rituximab and hyaluronidase/acalabrutinib/bendamustine"
+    ],
     "acalabrutinib/bendamustine/rituximab regimen": [
         "acalabrutinib-bendamustine-rituximab",
         "acalabrutinib/bendamustine/rituximab",
@@ -2990,6 +3002,16 @@
         "venclexta/calquence/gazyva",
         "venetoclax/acalabrutinib/obinutuzumab",
         "venetoclax/obinutuzumab/acalabrutinib"
+    ],
+    "acalabrutinib/rituximab and hyaluronidase regimen": [
+        "acalabrutinib plus rituximab and hyaluronidase",
+        "acalabrutinib-rituximab and hyaluronidase",
+        "acalabrutinib/rituximab and human hyaluronidase",
+        "acalabrutinib/rituximab and hyaluronidase",
+        "acalabrutinib/rituximab and hyaluronidase human",
+        "acalabrutinib/rituximab and hyaluronidase regimen",
+        "calquence/rituxan hycela",
+        "rituximab and hyaluronidase/acalabrutinib"
     ],
     "acalabrutinib/rituximab regimen": [
         "acalabrutinib plus rituximab",
@@ -4112,6 +4134,13 @@
         "actinium ac 225-fl-020",
         "actinium ac 225-labeled fl-020"
     ],
+    "actinium ac 225-fl-261": [
+        "225ac-fl-261",
+        "[225ac]ac-fl-261",
+        "actinium ac 225 fl-261",
+        "actinium ac 225-fl-261",
+        "actinium ac 225-labeled fl-261"
+    ],
     "actinium ac 225-fpi-1434": [
         "225ac-fpi-1434",
         "[225ac]-fpi-1434",
@@ -4125,6 +4154,14 @@
         "fpx 01",
         "fpx-01",
         "fpx01"
+    ],
+    "actinium ac 225-pd-32766 pd-32766t": [
+        "225ac-pd-32766 pd-32766t",
+        "actinium ac 225-labeled pd-32766 pd-32766t",
+        "actinium ac 225-pd-32766 pd-32766t",
+        "pd 32766t",
+        "pd-32766t",
+        "pd32766t"
     ],
     "actinium ac-225 felivotide mopaxetan": [
         "225ac-labeled psma-trillium",
@@ -5996,6 +6033,16 @@
         "pentostatin and alemtuzumab",
         "pentostatin/alemtuzumab regimen"
     ],
+    "alemtuzumab/rituximab and hyaluronidase regimen": [
+        "alemtuzumab plus rituximab and hyaluronidase",
+        "alemtuzumab-rituximab and hyaluronidase",
+        "alemtuzumab/rituximab and human hyaluronidase",
+        "alemtuzumab/rituximab and hyaluronidase",
+        "alemtuzumab/rituximab and hyaluronidase human",
+        "alemtuzumab/rituximab and hyaluronidase regimen",
+        "rituxan hycela/campath",
+        "rituximab and hyaluronidase/alemtuzumab"
+    ],
     "alemtuzumab/rituximab regimen": [
         "alemtuzumab and rituximab",
         "alemtuzumab and rituximab-abbs",
@@ -6766,6 +6813,14 @@
         "wu-cart 007",
         "wu-cart-007",
         "wu-cart007"
+    ],
+    "allogeneic anti-cd70 car t-cells bms-986527": [
+        "allogeneic anti-cd70 car t cells bms-986527",
+        "allogeneic anti-cd70 car t-cells bms-986527",
+        "allogeneic anti-cd70 car-t cells bms-986527",
+        "bms 986527",
+        "bms-986527",
+        "bms986527"
     ],
     "allogeneic anti-cd70 car/dntgf-brii-expressing gamma delta t-cells adi-270": [
         "adi 270",
@@ -7558,6 +7613,13 @@
     "allogeneic nkg2d car memory t-cells": [
         "allogeneic nkg2d car memory t-cells",
         "allogeneic nkg2d-car memory t-cells"
+    ],
+    "allogeneic nkg2d-cd3zeta-car-il-15-expressing natural killer cells": [
+        "allogeneic nkg2d-cd3zeta-car-il-15-expressing natural killer cells",
+        "allogeneic nkg2d-cd3zeta-car-il-15-expressing nk cells",
+        "allogeneic nkg2d-cd3zeta-car-il-15-expressing nks",
+        "allogeneic nkg2d.zeta-car-il-15-expressing nks",
+        "i15.nkg2d.zeta-nk cells"
     ],
     "allogeneic nkg2d-ox40-cd3zeta-car-mbil-15-expressing natural killer cells nkx101": [
         "allogeneic mbil-15/nkg2d-ox40-cd3zeta-car expressing nks nkx101",
@@ -14338,6 +14400,18 @@
         "arb202",
         "cdh17 x cd3 bispecific antibody arb202"
     ],
+    "anti-cdh17/anti-cldn18.2-top1i bispecific antibody-drug conjugate vbc108": [
+        "adc vbc108",
+        "anti-cdh17/anti-cldn18.2 bispecific adc vbc108",
+        "anti-cdh17/anti-cldn18.2-top1i adc vbc108",
+        "anti-cdh17/anti-cldn18.2-top1i bispecific antibody-drug conjugate vbc108",
+        "anti-cdh17/cldn18.2 bispecific adc vbc108",
+        "cdh17/cldn18.2-targeting adc vbc108",
+        "cldn18.2/cdh17-directed bi-specific antibody drug conjugate vbc108",
+        "vbc 108",
+        "vbc-108",
+        "vbc108"
+    ],
     "anti-cdh17/exatecan antibody-drug conjugate arr-217": [
         "adc arr-217",
         "anti-cadherin-17 adc arr-217",
@@ -14366,6 +14440,19 @@
         "anti-cdh17/mf-6 adc 7mw4911",
         "anti-cdh17/mf-6 antibody-drug conjugate 7mw4911",
         "cdh17-targeted antibody-drug conjugate 7mw4911"
+    ],
+    "anti-cdh17/mmae vhh-fc antibody-drug conjugate bhb810": [
+        "adc bhb810",
+        "anti-cdh17 adc bhb810",
+        "anti-cdh17/mmae adc bhb810",
+        "anti-cdh17/mmae antibody-drug conjugate bhb810",
+        "anti-cdh17/mmae vhh-fc adc bhb810",
+        "anti-cdh17/mmae vhh-fc antibody-drug conjugate bhb810",
+        "bhb 810",
+        "bhb-810",
+        "bhb810",
+        "cadherin-17-directed vhh-fc antibody-drug conjugate bhb810",
+        "cdh17-directed vhh-fc adc bhb810"
     ],
     "anti-cdh17/topoisomerase i inhibitor antibody-drug conjugate db-1324": [
         "adc db-1324",
@@ -14418,6 +14505,18 @@
         "sim 0505",
         "sim-0505",
         "sim0505"
+    ],
+    "anti-cdh6/anti-fra bispecific antibody-drug conjugate tj102": [
+        "anti-cdh6/anti-folr1 adc tj102",
+        "anti-cdh6/anti-fra adc tj102",
+        "anti-cdh6/anti-fra bispecific adc tj102",
+        "anti-cdh6/anti-fra bispecific antibody-drug conjugate tj102",
+        "anti-cdh6/anti-fra bispecific dual-payload antibody-drug conjugate tj102",
+        "anti-cdh6/anti-fra bispecific py-4car2/pe-e2k dual-payload antibody-drug conjugate tj102",
+        "anti-cdh6/fra bispecific adc tj102",
+        "tj 102",
+        "tj-102",
+        "tj102"
     ],
     "anti-cdh6/exatecan adc cusp06": [
         "amt 707",
@@ -15142,6 +15241,17 @@
         "qls 31905",
         "qls-31905",
         "qls31905"
+    ],
+    "anti-claudin18.2/exatecan antibody-drug conjugate lcb02a": [
+        "anti- cldn18.2 adc lcb02a",
+        "anti-claudin18.2 adc lcb02a",
+        "anti-claudin18.2 antibody-drug conjugate lcb02a",
+        "anti-claudin18.2/exatecan adc lcb02a",
+        "anti-claudin18.2/exatecan antibody-drug conjugate lcb02a",
+        "anti-cldn18.2/exatecan adc lcb02a",
+        "lcb 02a",
+        "lcb-02a",
+        "lcb02a"
     ],
     "anti-cytokine therapy": [
         "anti-cytokine therapy",
@@ -16308,6 +16418,17 @@
         "sar-444200",
         "sar444200"
     ],
+    "anti-gpnmb/auristatin s antibody-drug conjugate pf-08046033": [
+        "anti-gpnmb adc pf-08046033",
+        "anti-gpnmb antibody-drug conjugate pf-08046033",
+        "anti-gpnmb/auristatin s adc pf-08046033",
+        "anti-gpnmb/auristatin s antibody-drug conjugate pf-08046033",
+        "anti-gpnmb/aurs adc pf-08046033",
+        "gps",
+        "pf 08046033",
+        "pf-08046033",
+        "pf08046033"
+    ],
     "anti-gpr20/dxd antibody-drug conjugate ds-6157a": [
         "adc ds-6157a",
         "anti-gpr20 adc ds-6157a",
@@ -17405,6 +17526,15 @@
         "rg-7841",
         "rg7841"
     ],
+    "anti-ly6e/exatecan antibody-drug conjugate m7437": [
+        "anti-ly6e adc m7437",
+        "anti-ly6e/exatecan adc m7437",
+        "anti-ly6e/exatecan antibody-drug conjugate m7437",
+        "anti-lymphocyte antigen 6e adc m7437",
+        "m 7437",
+        "m-7437",
+        "m7437"
+    ],
     "anti-mage-a4 t-cell receptor/anti-cd3 scfv fusion protein imc-c103c": [
         "anti-mage-a4 t-cell receptor/anti-cd3 scfv fusion protein imc-c103c",
         "imc c103c",
@@ -18071,7 +18201,10 @@
         "ibi 363",
         "ibi-363",
         "ibi363",
-        "pd-1/il-2 bispecific molecule ibi363"
+        "pd-1/il-2 bispecific molecule ibi363",
+        "tak 928",
+        "tak-928",
+        "tak928"
     ],
     "anti-pd-1/il-2 fusion protein tev-56278": [
         "anti-pd-1/il-2 fusion protein tev-56278",
@@ -18648,6 +18781,15 @@
         "mtx-13",
         "mtx13"
     ],
+    "anti-ptk7/exatecan antibody-drug conjugate kivu-107": [
+        "anti-ptk7 adc kivu-107",
+        "anti-ptk7 antibody-drug conjugate kivu-107",
+        "anti-ptk7/exatecan adc kivu-107",
+        "anti-ptk7/exatecan antibody-drug conjugate kivu-107",
+        "kivu 107",
+        "kivu-107",
+        "kivu107"
+    ],
     "anti-ptk7/exatecan antibody-drug conjugate ly4175408": [
         "anti-ptk7 adc ly4175408",
         "anti-ptk7 antibody-drug conjugate ly4175408",
@@ -19075,6 +19217,13 @@
         "ds 3939a",
         "ds-3939a",
         "ds3939a"
+    ],
+    "anti-taa monoclonal antibody slx-1411": [
+        "anti-taa monoclonal antibody slx-1411",
+        "monoclonal antibody slx-1411",
+        "slx 1411",
+        "slx-1411",
+        "slx1411"
     ],
     "anti-taa monoclonal antibody-chelator conjugate bay3547922": [
         "anti-taa monoclonal antibody-chelator conjugate bay3547922",
@@ -20108,6 +20257,18 @@
         "sgn-b6a",
         "sgnb6a"
     ],
+    "anti-integrins/mmae peptide-drug conjugate ts-104": [
+        "anti-integrins pdc ts-104",
+        "anti-integrins peptide-drug conjugate ts-104",
+        "anti-integrins/mmae peptide-drug conjugate ts-104",
+        "anti-pip peptide-drug conjugate ts-104",
+        "pdc ts-104",
+        "pip/mmae pdc ts-104",
+        "polyspecific integrin-binding peptide/mmae pdc ts-104",
+        "ts 104",
+        "ts-104",
+        "ts104"
+    ],
     "anti-interleukin-1 beta monoclonal antibody": [
         "anti-il-1 beta monoclonal antibody",
         "anti-il-1b monoclonal antibody",
@@ -20570,6 +20731,13 @@
         "ipn60300",
         "top1i-containing antibody-drug conjugate ipn60300",
         "topoisomerase i inhibitor-containing adc ipn60300"
+    ],
+    "antibody-drug conjugate kk2223": [
+        "adc kk2223",
+        "antibody-drug conjugate kk2223",
+        "kk 2223",
+        "kk-2223",
+        "kk2223"
     ],
     "antibody-drug conjugate mbrc-201": [
         "adc mbrc-201",
@@ -22259,6 +22427,16 @@
         "scemblix-blincyto",
         "scemblix/blincyto"
     ],
+    "asciminib/cytarabine/methotrexate regimen": [
+        "asciminib-cytarabine-methotrexate",
+        "asciminib/cytarabine/hd methotrexate",
+        "asciminib/cytarabine/high-dose methotrexate",
+        "asciminib/cytarabine/leucovorin/methotrexate",
+        "asciminib/cytarabine/methotrexate",
+        "asciminib/cytarabine/methotrexate regimen",
+        "cytarabine/high-dose methotrexate/asciminib",
+        "scemblix/cytarabine/methotrexate"
+    ],
     "asciminib/dasatinib/prednisone regimen": [
         "asciminib-dasatinib-prednisone",
         "asciminib/dasatinib/prednisone",
@@ -22271,6 +22449,15 @@
         "asciminib/dexamethasone/vincristine",
         "asciminib/dexamethasone/vincristine regimen",
         "scemblix/dexamethasone/vincristine"
+    ],
+    "asciminib/inotuzumab ozogamicin regimen": [
+        "asciminib-inotuzumab ozogamicin",
+        "asciminib/inotuzumab ozogamicin",
+        "asciminib/inotuzumab ozogamicin regimen",
+        "inotuzumab ozogamicin plus asciminib",
+        "inotuzumab ozogamicin-asciminib",
+        "inotuzumab ozogamicin/asciminib",
+        "scemblix/besponsa"
     ],
     "asciminib/mercaptopurine/methotrexate/prednisone/vincristine regimen": [
         "asciminib-mercaptopurine-methotrexate-prednisone-vincristine",
@@ -23799,6 +23986,12 @@
         "tx 103",
         "tx-103",
         "tx103"
+    ],
+    "autologous anti-b7-h3 car-4-1bbl-expressing t-cells sjcarb7h3-41bbl-f2": [
+        "autologous anti-b7-h3 car-4-1bbl-expressing t-cells sjcarb7h3-41bbl-f2",
+        "autologous anti-b7-h3 car-t cells sjcarb7h3-41bbl-f2",
+        "autologous car t-cells sjcarb7h3-41bbl-f2",
+        "autologous sjcarb7h3-41bbl-f2"
     ],
     "autologous anti-b7-h3 car-4-1bbl-expressing t-cells sjcarb7h3_41bbl": [
         "autologous anti-b7-h3 car-4-1bbl-expressing t-cells sjcarb7h3_41bbl",
@@ -26380,6 +26573,13 @@
         "autologous sc-car.gpc3xil15-il21-expressing t cells",
         "il-15/il-21-armored icasp9-expressing glypican-3-specific car-expressing autologous t-cells"
     ],
+    "autologous il-15/ic9/anti-trailr2/anti-her2 bispecific car t-cells": [
+        "autologous anti-trailr2/her2 bispecific car-t cells",
+        "autologous il-15/ic9/anti-trailr2/anti-her2 bispecific car t-cells",
+        "htr2 cells",
+        "htr2 t-cells",
+        "trail-r2/her2 bi-specific chimeric antigen receptor t cells"
+    ],
     "autologous il-2-expressing anti-mesothelin car t-cells opb-101": [
         "autologous anti-msln car-t cells opb-101",
         "autologous il-2-expressing anti-mesothelin car t-cells opb-101",
@@ -26498,6 +26698,13 @@
     ],
     "autologous lymphoma immunoglobulin-derived scfv-chemokine dna vaccine": [
         "autologous lymphoma immunoglobulin-derived scfv-chemokine dna vaccine"
+    ],
+    "autologous m1 macrophage-derived vesicles vt-101": [
+        "autologous m1 macrophage-derived vesicle vt-101",
+        "autologous m1 macrophage-derived vesicles vt-101",
+        "vt 101",
+        "vt-101",
+        "vt101"
     ],
     "autologous mage-a10-specific hla-a2-restricted tcr c796 gene-engineered lymphocytes": [
         "autologous genetically-modified t-cells magea10c796",
@@ -27605,6 +27812,14 @@
         "axitinib/avelumab regimen",
         "bavencio/inlyta",
         "inlyta/bavencio"
+    ],
+    "avelumab/methotrexate regimen": [
+        "avelumab-methotrexate",
+        "avelumab/leucovorin/methotrexate",
+        "avelumab/methotrexate",
+        "avelumab/methotrexate regimen",
+        "bavencio/methotrexate",
+        "methotrexate/leucovorin/avelumab"
     ],
     "avenciguat": [
         "avenciguat"
@@ -29355,6 +29570,15 @@
         "fhd-609",
         "fhd609"
     ],
+    "brd9 molecular glue degrader amx-883": [
+        "amx 883",
+        "amx-883",
+        "amx883",
+        "brd9 degrader amx-883",
+        "brd9 molecular glue degrader amx-883",
+        "mgd amx-883",
+        "targeted molecular glue degrader amx-883"
+    ],
     "btk degrader": [
         "btk degrader"
     ],
@@ -30782,6 +31006,22 @@
         "bvd",
         "bvd regimen"
     ],
+    "belantamab mafodotin/carfilzomib/dexamethasone regimen": [
+        "belantamab mafodotin-blmf/carfilzomib/dexamethasone",
+        "belantamab mafodotin-carfilzomib-dexamethasone",
+        "belantamab mafodotin/carfilzomib/dexamethasone",
+        "belantamab mafodotin/carfilzomib/dexamethasone regimen",
+        "blenrep/kyprolis/dexamethasone",
+        "carfilzomib/dexamethasone/belantamab mafodotin-blmf"
+    ],
+    "belantamab mafodotin/dexamethasone/pomalidomide regimen": [
+        "belantamab mafodotin-blmf/dexamethasone/pomalidomide",
+        "belantamab mafodotin-dexamethasone-pomalidomide",
+        "belantamab mafodotin/dexamethasone/pomalidomide",
+        "belantamab mafodotin/dexamethasone/pomalidomide regimen",
+        "blenrep/dexamethasone/pomalyst",
+        "pomalidomide/dexamethasone/belantamab mafodotin-blmf"
+    ],
     "belapectin": [
         "belapectin",
         "galactoarabino-rhamnogalacturonate",
@@ -31292,6 +31532,27 @@
         "ofatumumab-bendamustine",
         "ofatumumab/bendamustine",
         "ofatumumab/bendamustine regimen"
+    ],
+    "bendamustine/polatuzumab vedotin/rituximab and hyaluronidase regimen": [
+        "bendamustine plus polatuzumab vedotin plus rituximab and hyaluronidase",
+        "bendamustine-polatuzumab vedotin-rituximab and hyaluronidase",
+        "bendamustine/polatuzumab vedotin-piiq/rituximab and hyaluronidase",
+        "bendamustine/polatuzumab vedotin/rituximab and human hyaluronidase",
+        "bendamustine/polatuzumab vedotin/rituximab and hyaluronidase",
+        "bendamustine/polatuzumab vedotin/rituximab and hyaluronidase human",
+        "bendamustine/polatuzumab vedotin/rituximab and hyaluronidase regimen",
+        "bendamustine/polivy/rituxan hycela",
+        "rituximab and hyaluronidase/polatuzumab vedotin/bendamustine"
+    ],
+    "bendamustine/rituximab and hyaluronidase regimen": [
+        "bendamustine plus rituximab and hyaluronidase",
+        "bendamustine-rituximab and hyaluronidase",
+        "bendamustine/rituxan hycela",
+        "bendamustine/rituximab and human hyaluronidase",
+        "bendamustine/rituximab and hyaluronidase",
+        "bendamustine/rituximab and hyaluronidase human",
+        "bendamustine/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/bendamustine"
     ],
     "bendamustine/rituximab followed by high-dose cytarabine/rituximab regimen": [
         "bendamustine-rituximab followed by high-dose cytarabine-rituximab",
@@ -33604,7 +33865,16 @@
         "cgt 9486",
         "cgt-9486",
         "cgt9486",
+        "ekitna",
         "plx9486"
+    ],
+    "bezuclastinib/sunitinib regimen": [
+        "bezuclastinib-sunitinib",
+        "bezuclastinib/sunitinib",
+        "bezuclastinib/sunitinib regimen",
+        "ekitna/sutent",
+        "sunitinib-bezuclastinib",
+        "sunitinib/bezuclastinib"
     ],
     "bi-functional alkylating agent val-083": [
         "bi-functional alkylating agent val-083",
@@ -35532,6 +35802,16 @@
         "vcd-daratumumab and hyaluronidase-fihj",
         "velcade-cyclophosphamide-dexamethasone plus darzalex faspro regimen"
     ],
+    "bortezomib/cyclophosphamide/dexamethasone/rituximab and hyaluronidase regimen": [
+        "bortezomib-cyclophosphamide-dexamethasone-rituximab and hyaluronidase",
+        "bortezomib/cyclophosphamide/dexamethasone plus rituximab and hyaluronidase",
+        "bortezomib/cyclophosphamide/dexamethasone/rituximab and human hyaluronidase",
+        "bortezomib/cyclophosphamide/dexamethasone/rituximab and hyaluronidase",
+        "bortezomib/cyclophosphamide/dexamethasone/rituximab and hyaluronidase human",
+        "bortezomib/cyclophosphamide/dexamethasone/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/bortezomib/cyclophosphamide/dexamethasone",
+        "velcade/cytoxan/decadron/rituxan hycela"
+    ],
     "bortezomib/cyclophosphamide/dexamethasone/rituximab regimen": [
         "b-drc",
         "b-drc regimen",
@@ -35671,6 +35951,15 @@
         "vdd",
         "velcade/doxil/dexamethasone"
     ],
+    "bortezomib/dexamethasone/rituximab and hyaluronidase regimen": [
+        "bortezomib-dexamethasone-rituximab and hyaluronidase",
+        "bortezomib/dexamethasone plus rituximab and hyaluronidase",
+        "bortezomib/dexamethasone/rituximab and human hyaluronidase",
+        "bortezomib/dexamethasone/rituximab and hyaluronidase",
+        "bortezomib/dexamethasone/rituximab and hyaluronidase human",
+        "bortezomib/dexamethasone/rituximab and hyaluronidase regimen",
+        "velcade/decadron/rituxan hycela"
+    ],
     "bortezomib/dexamethasone/selinexor regimen": [
         "bortezomib-dexamethasone-selinexor",
         "bortezomib-dexamethasone-selinexor regimen",
@@ -35784,11 +36073,30 @@
         "bosutinib monotherapy",
         "bosutinib regimen"
     ],
+    "bosutinib/cytarabine/methotrexate regimen": [
+        "bosulif/cytarabine/methotrexate",
+        "bosutinib-cytarabine-methotrexate",
+        "bosutinib/cytarabine/hd methotrexate",
+        "bosutinib/cytarabine/high-dose methotrexate",
+        "bosutinib/cytarabine/leucovorin/methotrexate",
+        "bosutinib/cytarabine/methotrexate",
+        "bosutinib/cytarabine/methotrexate regimen",
+        "cytarabine/high-dose methotrexate/bosutinib"
+    ],
     "bosutinib/dexamethasone/vincristine regimen": [
         "bosulif/dexamethasone/vincristine",
         "bosutinib-dexamethasone-vincristine",
         "bosutinib/dexamethasone/vincristine",
         "bosutinib/dexamethasone/vincristine regimen"
+    ],
+    "bosutinib/inotuzumab ozogamicin regimen": [
+        "bosulif/besponsa",
+        "bosutinib-inotuzumab ozogamicin",
+        "bosutinib/inotuzumab ozogamicin",
+        "bosutinib/inotuzumab ozogamicin regimen",
+        "inotuzumab ozogamicin plus bosutinib",
+        "inotuzumab ozogamicin-bosutinib",
+        "inotuzumab ozogamicin/bosutinib"
     ],
     "bosutinib/mercaptopurine/methotrexate/prednisone/vincristine regimen": [
         "bosulif/purinethol/oncovin/methotrexate/prednisone",
@@ -43442,6 +43750,17 @@
         "cbdca/ctx/vp-16",
         "cec regimen"
     ],
+    "carboplatin/dexamethasone/gemcitabine/rituximab and hyaluronidase regimen": [
+        "carboplatin-dexamethasone-gemcitabine-rituximab and hyaluronidase",
+        "carboplatin/dexamethasone/gemcitabine plus rituximab and hyaluronidase",
+        "carboplatin/dexamethasone/gemcitabine/rituxan hycela",
+        "carboplatin/dexamethasone/gemcitabine/rituximab and human hyaluronidase",
+        "carboplatin/dexamethasone/gemcitabine/rituximab and hyaluronidase",
+        "carboplatin/dexamethasone/gemcitabine/rituximab and hyaluronidase human",
+        "carboplatin/dexamethasone/gemcitabine/rituximab and hyaluronidase regimen",
+        "carboplatin/gemcitabine/dexamethasone plus rituximab and hyaluronidase",
+        "rituximab and hyaluronidase/carboplatin/dexamethasone/gemcitabine"
+    ],
     "carboplatin/dexamethasone/gemcitabine/rituximab regimen": [
         "carboplatin-dexamethasone-gemcitabine-rituximab",
         "carboplatin/dexamethasone/gemcitabine/rituximab",
@@ -43584,6 +43903,20 @@
         "etoposide-carboplatin regimen",
         "etoposide/carboplatin",
         "vc"
+    ],
+    "carboplatin/etoposide/ifosfamide/rituximab and hyaluronidase regimen": [
+        "carboplatin-etoposide-ifosfamide-rituximab and hyaluronidase",
+        "carboplatin/etoposide/ifosfamide plus rituximab and hyaluronidase",
+        "carboplatin/etoposide/ifosfamide/rituxan hycela",
+        "carboplatin/etoposide/ifosfamide/rituximab and human hyaluronidase",
+        "carboplatin/etoposide/ifosfamide/rituximab and hyaluronidase",
+        "carboplatin/etoposide/ifosfamide/rituximab and hyaluronidase human",
+        "carboplatin/etoposide/ifosfamide/rituximab and hyaluronidase regimen",
+        "ice plus rituxan hycela",
+        "ice plus rituximab and hyaluronidase",
+        "ice/rituximab and hyaluronidase",
+        "ifosfamide/mesna/carboplatin/etoposide plus rituximab and hyaluronidase",
+        "rituximab and hyaluronidase/carboplatin/etoposide/ifosfamide"
     ],
     "carboplatin/etoposide/melphalan regimen": [
         "carboplatin, etoposide, melphalan",
@@ -43866,6 +44199,15 @@
         "tch (paclitaxel)",
         "tpc"
     ],
+    "carboplatin/pembrolizumab regimen": [
+        "carboplatin-pembrolizumab",
+        "carboplatin/keytruda",
+        "carboplatin/pembrolizumab",
+        "carboplatin/pembrolizumab regimen",
+        "keytruda/carboplatin",
+        "pembrolizumab-carboplatin",
+        "pembrolizumab/carboplatin"
+    ],
     "carboplatin/pembrolizumab/pemetrexed regimen": [
         "carboplatin, pemetrexed, pembrolizumab",
         "carboplatin-keytruda-alimta",
@@ -44134,6 +44476,10 @@
         "dh-001",
         "dh001"
     ],
+    "cardiopulmonary resuscitation": [
+        "cardiopulmonary resuscitation",
+        "cpr"
+    ],
     "cardiotoxicity attenuation": [
         "cardiotoxicity attenuation"
     ],
@@ -44204,6 +44550,16 @@
         "kd",
         "kd regimen",
         "kyprolis/dexamethasone"
+    ],
+    "carfilzomib/dexamethasone/rituximab and hyaluronidase regimen": [
+        "carfilzomib-dexamethasone-rituximab and hyaluronidase",
+        "carfilzomib/dexamethasone plus rituximab and hyaluronidase",
+        "carfilzomib/dexamethasone/rituximab and human hyaluronidase",
+        "carfilzomib/dexamethasone/rituximab and hyaluronidase",
+        "carfilzomib/dexamethasone/rituximab and hyaluronidase human",
+        "carfilzomib/dexamethasone/rituximab and hyaluronidase regimen",
+        "kyprolis/decadron/rituxan hycela",
+        "rituximab and hyaluronidase/carfilzomib/dexamethasone"
     ],
     "carfilzomib/lenalidomide regimen": [
         "carfilzomib and lenalidomide (kr)",
@@ -45779,6 +46135,16 @@
         "cisplatin/libtayo/pemetrexed",
         "libtayo/cisplatin/pemetrexed",
         "pemetrexed/cisplatin/cemiplimab"
+    ],
+    "cemiplimab/isatuximab regimen": [
+        "cemiplimab-isatuximab",
+        "cemiplimab-rwlc-isatuximab-irfc",
+        "cemiplimab-rwlc/isatuximab-irfc",
+        "cemiplimab/isatuximab",
+        "cemiplimab/isatuximab regimen",
+        "isatuximab- cemiplimab",
+        "isatuximab/ cemiplimab",
+        "libtayo/sarclisa"
     ],
     "cemivameran": [
         "cemivameran"
@@ -48978,6 +49344,19 @@
         "ddgp regimen",
         "dexamethasone/cisplatin/gemcitabine/pegaspargase"
     ],
+    "cisplatin/dexamethasone/gemcitabine/rituximab and hyaluronidase regimen": [
+        "cisplatin-dexamethasone-gemcitabine-rituximab and hyaluronidase",
+        "cisplatin/dexamethasone/gemcitabine plus rituximab and hyaluronidase",
+        "cisplatin/dexamethasone/gemcitabine/rituxan hycela",
+        "cisplatin/dexamethasone/gemcitabine/rituximab and human hyaluronidase",
+        "cisplatin/dexamethasone/gemcitabine/rituximab and hyaluronidase",
+        "cisplatin/dexamethasone/gemcitabine/rituximab and hyaluronidase human",
+        "cisplatin/dexamethasone/gemcitabine/rituximab and hyaluronidase regimen",
+        "gdp plus rituxan hycela",
+        "gdp plus rituximab and hyaluronidase",
+        "gdp/rituximab and hyaluronidase",
+        "rituximab and hyaluronidase/cisplatin/dexamethasone/gemcitabine"
+    ],
     "cisplatin/docetaxel regimen": [
         "cisplatin and docetaxel (dc)",
         "cisplatin-docetaxel",
@@ -49441,6 +49820,15 @@
         "cisplatin/paclitaxel/trastuzumab",
         "cisplatin/paclitaxel/trastuzumab regimen"
     ],
+    "cisplatin/pembrolizumab regimen": [
+        "cisplatin-pembrolizumab",
+        "cisplatin/keytruda",
+        "cisplatin/pembrolizumab",
+        "cisplatin/pembrolizumab regimen",
+        "keytruda/cisplatin",
+        "pembrolizumab-cisplatin",
+        "pembrolizumab/cisplatin"
+    ],
     "cisplatin/pembrolizumab/pemetrexed regimen": [
         "cisplatin, pemetrexed, pembrolizumab",
         "cisplatin-keytruda-alimta",
@@ -49661,6 +50049,16 @@
         "cladribine/low-dose cytarabine plus venetoclax",
         "cladribine/low-dose cytarabine/venetoclax",
         "cladribine/low-dose cytarabine/venetoclax regimen"
+    ],
+    "cladribine/rituximab and hyaluronidase regimen": [
+        "cladribine plus rituximab and hyaluronidase",
+        "cladribine-rituximab and hyaluronidase",
+        "cladribine/rituxan hycela",
+        "cladribine/rituximab and human hyaluronidase",
+        "cladribine/rituximab and hyaluronidase",
+        "cladribine/rituximab and hyaluronidase human",
+        "cladribine/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/cladribine"
     ],
     "cladribine/rituximab regimen": [
         "cladribine and rituximab",
@@ -50915,6 +51313,13 @@
     ],
     "coagulation factor vii human": [
         "coagulation factor vii human"
+    ],
+    "coagulation factor viii preparation": [
+        "ahf",
+        "antihaemophilic factor; factor viii",
+        "antihemophilic factor",
+        "coagulation factor viii preparation",
+        "fviii"
     ],
     "coagulation factor viia human": [
         "coagulation factor viia human",
@@ -52209,6 +52614,14 @@
         "[64cu]-grip b",
         "copper cu 64 grip b",
         "copper cu 64-grip b"
+    ],
+    "copper cu 64-pd-32766 pd-32766d": [
+        "64cu-pd-32766 pd-32766d",
+        "copper cu 64-labeled pd-32766 pd-32766d",
+        "copper cu 64-pd-32766 pd-32766d",
+        "pd 32766d",
+        "pd-32766d",
+        "pd32766d"
     ],
     "copper cu 64-tz-sarar": [
         "64cu-tz-sarar",
@@ -53807,6 +54220,17 @@
     "cyclophosphamide/dexamethasone/doxorubicin": [
         "cyclophosphamide/dexamethasone/doxorubicin"
     ],
+    "cyclophosphamide/dexamethasone/doxorubicin/rituximab and hyaluronidase/vincristine regimen": [
+        "cvad plus rituximab and hyaluronidase",
+        "cvad/rituximab and hyaluronidase regimen",
+        "cyclophosphamide-dexamethasone-doxorubicin-rituximab and hyaluronidase-vincristine",
+        "cyclophosphamide/dexamethasone/doxorubicin/rituximab and human hyaluronidase/vincristine",
+        "cyclophosphamide/dexamethasone/doxorubicin/rituximab and hyaluronidase human/vincristine",
+        "cyclophosphamide/dexamethasone/doxorubicin/rituximab and hyaluronidase/vincristine",
+        "cyclophosphamide/dexamethasone/doxorubicin/rituximab and hyaluronidase/vincristine regimen",
+        "cyclophosphamide/vincristine/doxorubicin/dexamethasone plus rituxan hycela",
+        "cyclophosphamide/vincristine/doxorubicin/dexamethasone plus rituximab and hyaluronidase"
+    ],
     "cyclophosphamide/dexamethasone/obinutuzumab regimen": [
         "cyclophosphamide-dexamethasone-gazyva",
         "cyclophosphamide-dexamethasone-obinutuzumab",
@@ -54146,6 +54570,16 @@
         "cyclophosphamide/prednisolone/vinblastine",
         "cyclophosphamide/prednisolone/vinblastine regimen",
         "cytoxan/prednisolone/rituxan/vinblastine"
+    ],
+    "cyclophosphamide/prednisone/rituximab and hyaluronidase regimen": [
+        "cyclophosphamide-prednisone-rituximab and hyaluronidase",
+        "cyclophosphamide/prednisone plus rituximab and hyaluronidase",
+        "cyclophosphamide/prednisone/rituxan hycela",
+        "cyclophosphamide/prednisone/rituximab and human hyaluronidase",
+        "cyclophosphamide/prednisone/rituximab and hyaluronidase",
+        "cyclophosphamide/prednisone/rituximab and hyaluronidase human",
+        "cyclophosphamide/prednisone/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/cyclophosphamide/prednisone"
     ],
     "cyclophosphamide/prednisone/rituximab regimen": [
         "cp-r regimen",
@@ -54575,6 +55009,16 @@
         "cog 2951 regimen",
         "cytarabine-mitoxantrone regimen"
     ],
+    "cytarabine/dasatinib/methotrexate regimen": [
+        "cytarabine-dasatinib-methotrexate",
+        "cytarabine/dasatinib/hd methotrexate",
+        "cytarabine/dasatinib/high-dose methotrexate",
+        "cytarabine/dasatinib/leucovorin/methotrexate",
+        "cytarabine/dasatinib/methotrexate",
+        "cytarabine/dasatinib/methotrexate regimen",
+        "cytarabine/high-dose methotrexate/dasatinib",
+        "cytarabine/sprycel/methotrexate"
+    ],
     "cytarabine/daunorubicin regimen": [
         "5 and 2 consolidation regimen",
         "5-2 consolidation regimen",
@@ -54725,6 +55169,18 @@
         "fludarabine-cytarabine-mitoxantrone",
         "fludarabine/cytarabine/mitoxantrone"
     ],
+    "cytarabine/fludarabine/oxaliplatin/rituximab and hyaluronidase regimen": [
+        "cytarabine-fludarabine-oxaliplatin-rituximab and hyaluronidase",
+        "cytarabine/fludarabine/oxaliplatin plus rituximab and hyaluronidase",
+        "cytarabine/fludarabine/oxaliplatin/rituxan hycela",
+        "cytarabine/fludarabine/oxaliplatin/rituximab and human hyaluronidase",
+        "cytarabine/fludarabine/oxaliplatin/rituximab and hyaluronidase",
+        "cytarabine/fludarabine/oxaliplatin/rituximab and hyaluronidase human",
+        "cytarabine/fludarabine/oxaliplatin/rituximab and hyaluronidase regimen",
+        "ofa plus rituximab and hyaluronidase",
+        "oxaliplatin/fludarabine/cytarabine plus rituximab and hyaluronidase",
+        "rituximab and hyaluronidase/cytarabine/fludarabine/oxaliplatin"
+    ],
     "cytarabine/fludarabine/oxaliplatin/rituximab regimen": [
         "cytarabine-fludarabine-oxaliplatin-rituximab",
         "cytarabine/fludarabine/oxaliplatin/rituxan",
@@ -54838,6 +55294,16 @@
         "cytarabine/idarubicin/tretinoin",
         "cytarabine/idarubicin/tretinoin regimen"
     ],
+    "cytarabine/imatinib/methotrexate regimen": [
+        "cytarabine-imatinib-methotrexate",
+        "cytarabine/gleevec/methotrexate",
+        "cytarabine/high-dose methotrexate/imatinib",
+        "cytarabine/imatinib/hd methotrexate",
+        "cytarabine/imatinib/high-dose methotrexate",
+        "cytarabine/imatinib/leucovorin/methotrexate",
+        "cytarabine/imatinib/methotrexate",
+        "cytarabine/imatinib/methotrexate regimen"
+    ],
     "cytarabine/leucovorin/methotrexate/pegaspargase regimen": [
         "cytarabine-leucovorin-methotrexate-pegaspargase",
         "cytarabine/leucovorin/methotrexate/pegaspargase",
@@ -54856,6 +55322,15 @@
         "cytarabine/methotrexate/methylprednisolone regimen",
         "cytarabine/methylprednisolone/methotrexate",
         "methotrexate/cytarabine/methylprednisolone"
+    ],
+    "cytarabine/methotrexate/nilotinib regimen": [
+        "cytarabine-methotrexate-nilotinib",
+        "cytarabine/hd methotrexate/nilotinib",
+        "cytarabine/high-dose methotrexate/nilotinib",
+        "cytarabine/leucovorin/methotrexate/nilotinib",
+        "cytarabine/methotrexate/nilotinib",
+        "cytarabine/methotrexate/nilotinib regimen",
+        "cytarabine/methotrexate/tasigna"
     ],
     "cytarabine/methotrexate/ponatinib regimen": [
         "cytarabine alternating with methotrexate/ponatinib",
@@ -55556,6 +56031,19 @@
         "dna plasmid vector ppra-psm vaccine",
         "dna vector ppra-psm vaccine",
         "pra-psm-expressing plasmid"
+    ],
+    "dna-pk inhibitor amo959": [
+        "amo 959",
+        "amo-959",
+        "amo959",
+        "by 101298",
+        "by 1298",
+        "by-101298",
+        "by-1298",
+        "by101298",
+        "by1298",
+        "dna-dependent protein kinase inhibitor amo959",
+        "dna-pk inhibitor amo959"
     ],
     "dna-pk inhibitor azd7648": [
         "7-methyl-2-[(7-methyl[1,2,4]triazolo[1,5-a]pyridin-6-yl)amino]-9-(tetrahydro-2h-pyran-4-yl)-7,9-dihydro-8h-purin-8-one",
@@ -57027,6 +57515,15 @@
         "dasatinib/dexamethasone/vincristine",
         "dasatinib/dexamethasone/vincristine regimen",
         "sprycel/dexamethasone/vincristine"
+    ],
+    "dasatinib/inotuzumab ozogamicin regimen": [
+        "dasatinib-inotuzumab ozogamicin",
+        "dasatinib/inotuzumab ozogamicin regimen",
+        "dasautinib/inotuzumab ozogamicin",
+        "inotuzumab ozogamicin plus dasatinib",
+        "inotuzumab ozogamicin-dasatinib",
+        "inotuzumab ozogamicin/dasatinib",
+        "sprycel/besponsa"
     ],
     "dasatinib/prednisone regimen": [
         "dasatinib and prednisone",
@@ -59456,6 +59953,16 @@
         "dexamethasone/ninlaro/pomalyst",
         "ixazomib/pomalidomide/dexamethasone",
         "ixazomib/pomalidomide/dexamethasone regimen"
+    ],
+    "dexamethasone/ixazomib/rituximab and hyaluronidase regimen": [
+        "decadron/ninlaro/rituxan hycela",
+        "dexamethasone-ixazomib-rituximab and hyaluronidase",
+        "dexamethasone/ixazomib/rituximab and human hyaluronidase",
+        "dexamethasone/ixazomib/rituximab and hyaluronidase",
+        "dexamethasone/ixazomib/rituximab and hyaluronidase human",
+        "dexamethasone/ixazomib/rituximab and hyaluronidase regimen",
+        "ixazomib/dexamethasone plus rituximab and hyaluronidase",
+        "rituximab and hyaluronidase/dexamethasone/ixazomib"
     ],
     "dexamethasone/ixazomib/rituximab regimen": [
         "decadron/ninlaro/rituxan",
@@ -62506,7 +63013,10 @@
         "diroximel fumarate"
     ],
     "dirozalkib": [
-        "dirozalkib"
+        "dirozalkib",
+        "xzp 3621",
+        "xzp-3621",
+        "xzp3621"
     ],
     "dirucotide": [
         "dirucotide"
@@ -69436,7 +69946,12 @@
         "ly 122772"
     ],
     "envometinib": [
-        "envometinib"
+        "envometinib",
+        "imm 6-415",
+        "imm-6-415",
+        "imm6-415",
+        "mek inhibitor imm-6-415",
+        "meki imm-6-415"
     ],
     "envonalkib": [
         "envonalkib"
@@ -72481,6 +72996,14 @@
         "fulvestrant/everolimus",
         "fulvestrant/everolimus regimen"
     ],
+    "everolimus/giredestrant regimen": [
+        "everolimus-giredestrant",
+        "everolimus/giredestrant",
+        "everolimus/giredestrant regimen",
+        "everolimus/wilserdly",
+        "giredestrant-everolimus",
+        "giredestrant/everolimus"
+    ],
     "everolimus/imatinib regimen": [
         "everolimus-imatinib",
         "everolimus/imatinib",
@@ -74270,6 +74793,9 @@
     ],
     "facial plastic surgery": [
         "facial plastic surgery"
+    ],
+    "facilitated therapy": [
+        "facilitated therapy"
     ],
     "facinicline": [
         "facinicline"
@@ -76856,6 +77382,16 @@
         "fludarabine/melphalan regimen",
         "melphalan-fludarabine",
         "melphalan/fludarabine"
+    ],
+    "fludarabine/rituximab and hyaluronidase regimen": [
+        "fludarabine plus rituximab and hyaluronidase",
+        "fludarabine-rituximab and hyaluronidase",
+        "fludarabine/rituxan hycela",
+        "fludarabine/rituximab and human hyaluronidase",
+        "fludarabine/rituximab and hyaluronidase",
+        "fludarabine/rituximab and hyaluronidase human",
+        "fludarabine/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/fludarabine"
     ],
     "fludarabine/treosulfan regimen": [
         "fludarabine/grafapex",
@@ -80883,6 +81419,7 @@
     "gallium ga 68 nns309": [
         "68ga-nns309",
         "[68ga]-nns309",
+        "gallium ga 68 fxx489",
         "gallium ga 68 nns309"
     ],
     "gallium ga 68 nodaga-cbp8": [
@@ -82048,6 +82585,19 @@
         "gemox/polivy/rituxan",
         "r-gemox/polatuzumab vedotin-piiq"
     ],
+    "gemcitabine/oxaliplatin/rituximab and hyaluronidase regimen": [
+        "gemcitabine-oxaliplatin-rituximab and hyaluronidase",
+        "gemcitabine/oxaliplatin plus rituximab and hyaluronidase",
+        "gemcitabine/oxaliplatin/rituxan hycela",
+        "gemcitabine/oxaliplatin/rituximab and human hyaluronidase",
+        "gemcitabine/oxaliplatin/rituximab and hyaluronidase",
+        "gemcitabine/oxaliplatin/rituximab and hyaluronidase human",
+        "gemcitabine/oxaliplatin/rituximab and hyaluronidase regimen",
+        "gemox plus rituxan hycela",
+        "gemox plus rituximab and hyaluronidase",
+        "gemox/rituximab and hyaluronidase",
+        "rituximab and hyaluronidase/gemcitabine/oxaliplatin"
+    ],
     "gemcitabine/oxaliplatin/tislelizumab regimen": [
         "gemcitabine-oxaliplatin-tislelizumab",
         "gemcitabine/oxaliplatin plus tislelizumab",
@@ -82610,8 +83160,13 @@
         "selective estrogen receptor downregulator gdc-9545",
         "serd gdc-9545"
     ],
+    "giredestrant regimen": [
+        "giredestrant regimen",
+        "wilserdly regimen"
+    ],
     "giredestrant tartrate": [
-        "giredestrant tartrate"
+        "giredestrant tartrate",
+        "wilserdly"
     ],
     "girentuximab": [
         "cg250",
@@ -86393,6 +86948,17 @@
         "mitoxantrone/high-dose ara-c",
         "mitoxantrone/high-dose cytarabine"
     ],
+    "high-dose cytarabine/rituximab and hyaluronidase regimen": [
+        "hidac/rituximab and hyaluronidase",
+        "high-dose arac/rituximab and hyaluronidase",
+        "high-dose cytarabine plus rituximab and hyaluronidase",
+        "high-dose cytarabine-rituximab and hyaluronidase",
+        "high-dose cytarabine/rituximab and human hyaluronidase",
+        "high-dose cytarabine/rituximab and hyaluronidase",
+        "high-dose cytarabine/rituximab and hyaluronidase human",
+        "high-dose cytarabine/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/high-dose cytarabine"
+    ],
     "high-dose cytarabine/rituximab regimen": [
         "cytarabine-rituximab",
         "cytosar-u/rituxan",
@@ -86423,6 +86989,19 @@
         "high-dose yervoy regimen",
         "ipilimumab regimen high-dose"
     ],
+    "high-dose methotrexate/rituximab and hyaluronidase regimen": [
+        "hd-mtx/rituximab and hyaluronidase",
+        "high-dose methotrexate plus rituximab and hyaluronidase",
+        "high-dose methotrexate-rituximab and hyaluronidase",
+        "high-dose methotrexate/leucovorin plus rituximab and hyaluronidase",
+        "high-dose methotrexate/leucovorin/rituximab and hyaluronidase",
+        "high-dose methotrexate/rituxan hycela",
+        "high-dose methotrexate/rituximab and human hyaluronidase",
+        "high-dose methotrexate/rituximab and hyaluronidase",
+        "high-dose methotrexate/rituximab and hyaluronidase human",
+        "high-dose methotrexate/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/high-dose methotrexate"
+    ],
     "high-dose methotrexate/rituximab regimen": [
         "hd-mtx/rituximab regimen",
         "high-dose methotrexate plus rituximab",
@@ -86451,6 +87030,18 @@
         "high-dose methylprednisolone/obinutuzumab regimen",
         "obinutuzumab/high-dose methylprednisolone",
         "obinutuzumab/high-dose methylprednisolone regimen"
+    ],
+    "high-dose methylprednisolone/rituximab and hyaluronidase regimen": [
+        "hdmp plus rituximab and hyaluronidase",
+        "hdmp/rituximab and hyaluronidase",
+        "high-dose methylprednisolone plus rituximab and hyaluronidase",
+        "high-dose methylprednisolone-rituximab and hyaluronidase",
+        "high-dose methylprednisolone/rituxan hycela",
+        "high-dose methylprednisolone/rituximab and human hyaluronidase",
+        "high-dose methylprednisolone/rituximab and hyaluronidase",
+        "high-dose methylprednisolone/rituximab and hyaluronidase human",
+        "high-dose methylprednisolone/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/high-dose methylprednisolone"
     ],
     "high-dose methylprednisolone/rituximab regimen": [
         "hdmp-r",
@@ -86738,6 +87329,7 @@
         "mssm/biir hdc vax-001"
     ],
     "hot flashes attenuation": [
+        "hot flash attenuation",
         "hot flashes attenuation"
     ],
     "hou gu mi xi": [
@@ -87825,6 +88417,67 @@
         "hypercvad",
         "hypercvad regimen",
         "hyperfractionated cyclophosphamide-vincristine-adriamycin-dexamethasone regimen"
+    ],
+    "hypercvad/asciminib regimen": [
+        "asciminib/cyclophosphamide/dexamethasone/doxorubicin/vincristine",
+        "asciminib/cyclophosphamide/vincristine/doxorubicin/dexamethasone",
+        "cyclophosphamide/dexamethasone/doxorubicin/vincristine/asciminib",
+        "cyclophosphamide/mesna/vincristine/doxorubicin/dexamethasone/asciminib",
+        "hypercvad-asciminib",
+        "hypercvad/asciminib",
+        "hypercvad/asciminib regimen",
+        "hypercvad/scemblix",
+        "hyperfractionated cyclophosphamide-vincristine-adriamycin-dexamethasone plus asciminib regimen"
+    ],
+    "hypercvad/bosutinib regimen": [
+        "bosutinib/cyclophosphamide/vincristine/doxorubicin/dexamethasone",
+        "cyclophosphamide/dexamethasone/doxorubicin/vincristine/bosutinib",
+        "cyclophosphamide/mesna/vincristine/doxorubicin/dexamethasone/bosutinib",
+        "hypercvad-bosutinib",
+        "hypercvad/bosulif",
+        "hypercvad/bosutinib",
+        "hypercvad/bosutinib regimen",
+        "hyperfractionated cyclophosphamide-vincristine-adriamycin-dexamethasone plus bosutinib regimen"
+    ],
+    "hypercvad/dasatinib regimen": [
+        "cyclophosphamide/dexamethasone/doxorubicin/vincristine/dasatinib",
+        "cyclophosphamide/mesna/vincristine/doxorubicin/dexamethasone/dasatinib",
+        "dasatinib/cyclophosphamide/vincristine/doxorubicin/dexamethasone",
+        "hypercvad-dasatinib",
+        "hypercvad/dasatinib",
+        "hypercvad/dasatinib regimen",
+        "hypercvad/sprycel",
+        "hyperfractionated cyclophosphamide-vincristine-adriamycin-dexamethasone plus dasatinib regimen"
+    ],
+    "hypercvad/imatinib regimen": [
+        "cyclophosphamide/dexamethasone/doxorubicin/vincristine/imatinib",
+        "cyclophosphamide/mesna/vincristine/doxorubicin/dexamethasone/imatinib",
+        "hypercvad-imatinib",
+        "hypercvad/gleevec",
+        "hypercvad/imatinib",
+        "hypercvad/imatinib regimen",
+        "hyperfractionated cyclophosphamide-vincristine-adriamycin-dexamethasone plus imatinib regimen",
+        "imatinib/cyclophosphamide/vincristine/doxorubicin/dexamethasone"
+    ],
+    "hypercvad/nilotinib regimen": [
+        "cyclophosphamide/dexamethasone/doxorubicin/vincristine/nilotinib",
+        "cyclophosphamide/mesna/vincristine/doxorubicin/dexamethasone/nilotinib",
+        "hypercvad-nilotinib",
+        "hypercvad/nilotinib",
+        "hypercvad/nilotinib regimen",
+        "hypercvad/tasigna",
+        "hyperfractionated cyclophosphamide-vincristine-adriamycin-dexamethasone plus nilotinib regimen",
+        "nilotinib/cyclophosphamide/vincristine/doxorubicin/dexamethasone"
+    ],
+    "hypercvad/ponatinib regimen": [
+        "cyclophosphamide/dexamethasone/doxorubicin/vincristine/ponatinib",
+        "cyclophosphamide/mesna/vincristine/doxorubicin/dexamethasone/ponatinib",
+        "hypercvad-ponatinib",
+        "hypercvad/iclusig",
+        "hypercvad/ponatinib",
+        "hypercvad/ponatinib regimen",
+        "hyperfractionated cyclophosphamide-vincristine-adriamycin-dexamethasone plus ponatinib regimen",
+        "ponatinib/cyclophosphamide/vincristine/doxorubicin/dexamethasone"
     ],
     "hypercvad/venetoclax regimen": [
         "cyclophosphamide/dexamethasone/doxorubicin/venetoclax/vincristine",
@@ -89527,6 +90180,16 @@
         "idelalisib regimen",
         "zydelig regimen"
     ],
+    "idelalisib/rituximab and hyaluronidase regimen": [
+        "idelalisib plus rituximab and hyaluronidase",
+        "idelalisib-rituximab and hyaluronidase",
+        "idelalisib/rituximab and human hyaluronidase",
+        "idelalisib/rituximab and hyaluronidase",
+        "idelalisib/rituximab and hyaluronidase human",
+        "idelalisib/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/idelalisib",
+        "zydelig/rituxan hycela"
+    ],
     "idelalisib/rituximab regimen": [
         "idelalisib and rituximab",
         "idelalisib and rituximab-abbs",
@@ -90128,6 +90791,15 @@
         "imatinib mesylate regimen",
         "imatinib monotherapy",
         "imatinib regimen"
+    ],
+    "imatinib/inotuzumab ozogamicin regimen": [
+        "gleevec/besponsa",
+        "imatinib-inotuzumab ozogamicin",
+        "imatinib/inotuzumab ozogamicin regimen",
+        "imautinib/inotuzumab ozogamicin",
+        "inotuzumab ozogamicin plus imsatinib",
+        "inotuzumab ozogamicin-imatinib",
+        "inotuzumab ozogamicin/imatinib"
     ],
     "imatinib/mercaptopurine/methotrexate/prednisone/vincristine regimen": [
         "imatinib-mercaptopurine-methotrexate-prednisone-vincristine",
@@ -92246,6 +92918,24 @@
         "besponsa regimen",
         "inotuzumab ozogamicin monotherapy",
         "inotuzumab ozogamicin regimen"
+    ],
+    "inotuzumab ozogamicin/nilotinib regimen": [
+        "besponsa/tasigna",
+        "inotuzumab ozogamicin plus nilotinib",
+        "inotuzumab ozogamicin-nilotinib",
+        "inotuzumab ozogamicin/nilotinib",
+        "inotuzumab ozogamicin/nilotinib regimen",
+        "nilotinib-inotuzumab ozogamicin",
+        "nilotinib/inotuzumab ozogamicin"
+    ],
+    "inotuzumab ozogamicin/ponatinib regimen": [
+        "iclusig/besponsa",
+        "inotuzumab ozogamicin plus ponatinib",
+        "inotuzumab ozogamicin-ponatinib",
+        "inotuzumab ozogamicin/ponatinib",
+        "inotuzumab ozogamicin/ponatinib regimen",
+        "ponatinib-inotuzumab ozogamicin",
+        "ponatinib/inotuzumab ozogamicin"
     ],
     "inpegsomatropin": [
         "inpegsomatropin"
@@ -98182,6 +98872,14 @@
         "lead pb 203-mp0712",
         "pb203-dotam-mam279"
     ],
+    "lead pb 203-rmx-vh-pib": [
+        "203pb-rmx-vh-pib",
+        "203pb-rmx-vhpib",
+        "lead pb 203 rmx-vhpib",
+        "lead pb 203-labeled rmx-vhpib",
+        "lead pb 203-rmx-vh-pib",
+        "lead pb 203-rmx-vhpib"
+    ],
     "lead pb 203-vmt01": [
         "203pb-dota-vmt-mcr1",
         "[203pb]-vmt01",
@@ -100643,6 +101341,13 @@
         "mrna 2416",
         "mrna-2416"
     ],
+    "lipid nanoparticle encapsulated self-replicating mrna encoding human il-12 stx-003": [
+        "lipid nanoparticle encapsulated self-replicating mrna encoding human il-12 stx-003",
+        "lnp encapsulated self-replicating mrna encoding hil-12 stx-003",
+        "stx 003",
+        "stx-003",
+        "stx003"
+    ],
     "lipid nanoparticle encapsulated self-replicating rna encoding human il-12 jcxh-211": [
         "jcxh 211",
         "jcxh-211",
@@ -101259,6 +101964,15 @@
     "live attenuated measles virus vaccine": [
         "live attenuated measles virus vaccine"
     ],
+    "live biotherapeutic product-containing microbiota augmentation to reestablish commensal organisms": [
+        "commensal bacterial strain-based lbp-marco",
+        "lbp microbiota augmentation to reestablish commensal organisms",
+        "lbp-marco",
+        "live biotherapeutic product marco",
+        "live biotherapeutic product microbiota augmentation to reestablish commensal organisms",
+        "live biotherapeutic product-containing microbiota augmentation to reestablish commensal organisms",
+        "microbiota-based lbp-marco"
+    ],
     "live freeze-dried lactic acid bacteria probiotic": [
         "live freeze-dried lactic acid bacteria probiotic",
         "vsl#3",
@@ -101870,6 +102584,17 @@
         "loncastuximab tesirine regimen",
         "loncastuximab tesirine-lpyl regimen",
         "zynlonta regimen"
+    ],
+    "loncastuximab tesirine/rituximab and hyaluronidase regimen": [
+        "loncastuximab tesirine plus rituximab and hyaluronidase",
+        "loncastuximab tesirine-lpyl/rituximab and hyaluronidase",
+        "loncastuximab tesirine-rituximab and hyaluronidase",
+        "loncastuximab tesirine/rituximab and human hyaluronidase",
+        "loncastuximab tesirine/rituximab and hyaluronidase",
+        "loncastuximab tesirine/rituximab and hyaluronidase human",
+        "loncastuximab tesirine/rituximab and hyaluronidase regimen",
+        "rituximab and hyaluronidase/loncastuximab tesirine",
+        "zynlonta/rituxan hycela"
     ],
     "loncastuximab tesirine/rituximab regimen": [
         "loncastuximab tesirine plus rituximab",
@@ -103018,6 +103743,18 @@
         "[177lu]-ff58",
         "lutetium lu 177 ff58"
     ],
+    "lutetium lu 177 girentuximab tetraxetan": [
+        "177lu girentuximab tetraxetan",
+        "177lu-dota-cg250",
+        "177lu-dota-girentuximab",
+        "177lu-tlx250",
+        "lutetium (177lu) girentuximab tetraxetan",
+        "lutetium lu 177 girentuximab tetraxetan",
+        "lutetium lu-177 girentuximab",
+        "lutetium lu-177-dota-chimeric monoclonal antibody cg250",
+        "lutetium-177 labeled cg250",
+        "tlx250-tx"
+    ],
     "lutetium lu 177 lnc1004": [
         "177lu-lnc1004",
         "lutetium lu 177 lnc1004",
@@ -103280,12 +104017,6 @@
         "cyt-500",
         "lutetium lu 177-labeled capromab",
         "lutetium lu-177 capromab"
-    ],
-    "lutetium lu-177 girentuximab": [
-        "177lu-dota-cg250",
-        "lutetium lu-177 girentuximab",
-        "lutetium lu-177-dota-chimeric monoclonal antibody cg250",
-        "lutetium-177 labeled cg250"
     ],
     "lutetium lu-177 psma-r2": [
         "177lu-psma-r2",
@@ -107297,6 +108028,9 @@
     "mepiroxol": [
         "mepiroxol"
     ],
+    "mepitel film wound management": [
+        "mepitel film wound management"
+    ],
     "mepitiostane": [
         "mepitiostane"
     ],
@@ -110286,6 +111020,60 @@
         "low-dose cyclophosphamide/hydroxydaunorubicin/oncovin/prednisone regimen",
         "mini-chop regimen"
     ],
+    "mini-hypercvd/asciminib regimen": [
+        "asciminib/mini-hyper cyclophoshamide/vincristine/dexamethasone",
+        "asciminib/mini-hypercvd",
+        "mini-hyper-cvd/asciminib",
+        "mini-hypercvd-asciminib",
+        "mini-hypercvd/asciminib",
+        "mini-hypercvd/asciminib regimen",
+        "mini-hypercvd/scemblix"
+    ],
+    "mini-hypercvd/bosutinib regimen": [
+        "bosutinib/mini-hyper cyclophoshamide/vincristine/dexamethasone",
+        "bosutinib/mini-hypercvd",
+        "mini-hyper-cvd/bosutinib",
+        "mini-hypercvd-bosutinib",
+        "mini-hypercvd/bosulif",
+        "mini-hypercvd/bosutinib",
+        "mini-hypercvd/bosutinib regimen"
+    ],
+    "mini-hypercvd/dasatinib regimen": [
+        "dasatinib/mini-hyper cyclophoshamide/vincristine/dexamethasone",
+        "dasatinib/mini-hypercvd",
+        "mini-hyper-cvd/dasatinib",
+        "mini-hypercvd-dasatinib",
+        "mini-hypercvd/dasatinib",
+        "mini-hypercvd/dasatinib regimen",
+        "mini-hypercvd/sprycel"
+    ],
+    "mini-hypercvd/imatinib regimen": [
+        "imatinib/mini-hyper cyclophoshamide/vincristine/dexamethasone",
+        "imatinib/mini-hypercvd",
+        "mini-hyper-cvd/imatinib",
+        "mini-hypercvd-imatinib",
+        "mini-hypercvd/gleevec",
+        "mini-hypercvd/imatinib",
+        "mini-hypercvd/imatinib regimen"
+    ],
+    "mini-hypercvd/nilotinib regimen": [
+        "mini-hyper-cvd/nilotinib",
+        "mini-hypercvd-nilotinib",
+        "mini-hypercvd/nilotinib",
+        "mini-hypercvd/nilotinib regimen",
+        "mini-hypercvd/tasigna",
+        "nilotinib/mini-hyper cyclophoshamide/vincristine/dexamethasone",
+        "nilotinib/mini-hypercvd"
+    ],
+    "mini-hypercvd/ponatinib regimen": [
+        "mini-hyper-cvd/ponatinib",
+        "mini-hypercvd-ponatinib",
+        "mini-hypercvd/iclusig",
+        "mini-hypercvd/ponatinib",
+        "mini-hypercvd/ponatinib regimen",
+        "ponatinib/mini-hyper cyclophoshamide/vincristine/dexamethasone",
+        "ponatinib/mini-hypercvd"
+    ],
     "mini-hyper-cvd regimen": [
         "mini-hyper-cvd",
         "mini-hyper-cvd regimen"
@@ -111391,6 +112179,13 @@
         "modified dcf regimen",
         "modified docetaxel/cisplatin/fluorouracil",
         "modified tpf regimen"
+    ],
+    "modified folfiri regimen": [
+        "mfolfiri",
+        "modified fluorouracil continuous infusion/leucovorin/irinotecan",
+        "modified fluorouracil/folinic acid/irinotecan",
+        "modified fluorouracil/leucovorin/irinotecan",
+        "modified folfiri regimen"
     ],
     "modified folfirinox regimen": [
         "dose-adjusted folfirinox regimen",
@@ -115847,6 +116642,22 @@
     "neisseria meningitidis group y capsular polysaccharide diphtheria toxoid conjugate antigen": [
         "neisseria meningitidis group y capsular polysaccharide diphtheria toxoid conjugate antigen",
         "neisseria meningitidis group y polysaccharide conjugate antigen, a"
+    ],
+    "neladalkib": [
+        "alk inhibitor nuv-655",
+        "alk inhibitor nvl-655",
+        "neladalkib",
+        "nelkarmi",
+        "nuv 655",
+        "nuv-655",
+        "nuv655",
+        "nvl 655",
+        "nvl-655",
+        "nvl655"
+    ],
+    "neladalkib regimen": [
+        "neladalkib regimen",
+        "nelkarmi regimen"
     ],
     "neladenoson bialanate": [
         "neladenoson bialanate"
@@ -122020,6 +122831,7 @@
         "recombinant chemokine, other"
     ],
     "other therapy": [
+        "other therapeutic procedure",
         "other therapy"
     ],
     "other vaccination": [
@@ -123063,6 +123875,14 @@
         "p53 y220c reactivator jab-30355",
         "tp53 y220c reactivator jab-30355",
         "tumor suppressor p53 y220c activator jab-30355"
+    ],
+    "p53 y220c reactivator lg00313112": [
+        "lg 00313112",
+        "lg-00313112",
+        "lg00313112",
+        "p53 y220c reactivator lg00313112",
+        "tp53 y220c activator lg00313112",
+        "tp53 y220c reactivator lg00313112"
     ],
     "p53 y220c reactivator nts071": [
         "nts 071",
@@ -124450,6 +125270,13 @@
         "prmt5 inhibitor bms-986504",
         "prmt5-mta complex inhibitor mrtx1719",
         "prmt5-mta inhibitor mrtx1719"
+    ],
+    "prmt5 inhibitor gs-5319": [
+        "gs 5319",
+        "gs-5319",
+        "gs5319",
+        "mta-cooperative prmt5 inhibitor gs-5319",
+        "prmt5 inhibitor gs-5319"
     ],
     "prmt5 inhibitor ide892": [
         "ide 892",
@@ -128276,6 +129103,16 @@
         "pentostatin monotherapy",
         "pentostatin regimen"
     ],
+    "pentostatin/rituximab and hyaluronidase regimen": [
+        "pentostatin plus rituximab and hyaluronidase",
+        "pentostatin-rituximab and hyaluronidase",
+        "pentostatin/rituximab and human hyaluronidase",
+        "pentostatin/rituximab and hyaluronidase",
+        "pentostatin/rituximab and hyaluronidase human",
+        "pentostatin/rituximab and hyaluronidase regimen",
+        "rituxan hycela/nipent",
+        "rituximab and hyaluronidase/pentostatin"
+    ],
     "pentostatin/rituximab regimen": [
         "nipent/rituxan regimen",
         "pentostatin plus rituximab",
@@ -129020,6 +129857,12 @@
     "personalized ultra-fractionated stereotactic adaptive radiotherapy": [
         "personalized ultra-fractionated stereotactic adaptive radiotherapy",
         "pulsar"
+    ],
+    "perturbation-based balance training": [
+        "pbbt",
+        "perturbation-based balance training",
+        "postural perturbation training",
+        "reactive balance training"
     ],
     "pertussis toxin": [
         "pertussis toxin"
@@ -130550,7 +131393,13 @@
         "pimicotinib"
     ],
     "pimicotinib hydrochloride": [
-        "pimicotinib hydrochloride"
+        "pimicotinib hydrochloride",
+        "pimicotinib hydrochloride monohydrate",
+        "pimjetmi"
+    ],
+    "pimicotinib regimen": [
+        "pimicotinib regimen",
+        "pimjetmi regimen"
     ],
     "pimilprost": [
         "pimilprost"
@@ -132088,6 +132937,17 @@
         "polatuzumab vedotin-piiq regimen",
         "polivy regimen"
     ],
+    "polatuzumab vedotin/rituximab and hyaluronidase regimen": [
+        "polatuzumab vedotin plus rituximab and hyaluronidase",
+        "polatuzumab vedotin-piiq/rituximab and hyaluronidase",
+        "polatuzumab vedotin-rituximab and hyaluronidase",
+        "polatuzumab vedotin/rituximab and human hyaluronidase",
+        "polatuzumab vedotin/rituximab and hyaluronidase",
+        "polatuzumab vedotin/rituximab and hyaluronidase human",
+        "polatuzumab vedotin/rituximab and hyaluronidase regimen",
+        "polivy/rituxan hycela",
+        "rituximab and hyaluronidase/polatuzumab vedotin"
+    ],
     "polatuzumab vedotin/rituximab regimen": [
         "polatuzumab vedotin plus rituximab",
         "polatuzumab vedotin-piiq plus rituximab",
@@ -132821,6 +133681,11 @@
     "portacath placement": [
         "port-a-cath placement",
         "portacath placement"
+    ],
+    "portacaval shunt procedure": [
+        "portacaval shunt procedure",
+        "portal-caval shunt placement",
+        "portocaval shunt placement"
     ],
     "porustobart": [
         "anti-ctla-4 monoclonal antibody hbm4003",
@@ -138358,6 +139223,14 @@
         "radiofrequency interstitial ablation",
         "rfa"
     ],
+    "radioimmunoconjugate slr-108": [
+        "antibody-radionuclide conjugate slr-108",
+        "arc slr-108",
+        "radioimmunoconjugate slr-108",
+        "slr 108",
+        "slr-108",
+        "slr108"
+    ],
     "radioimmunotherapy": [
         "immunoradiotherapy",
         "immunotherapy, cancer, radioisotope",
@@ -143333,6 +144206,16 @@
         "rituximab and hyaluronidase/thalidomide regimen",
         "thalidomide/rituximab and hyaluronidase",
         "thalomid/rituxan hycela"
+    ],
+    "rituximab and hyaluronidase/vemurafenib regimen": [
+        "rituxan hycela/zelboraf",
+        "rituximab and human hyaluronidase/vemurafenib",
+        "rituximab and hyaluronidase human/vemurafenib",
+        "rituximab and hyaluronidase-vemurafenib",
+        "rituximab and hyaluronidase/vemurafenib",
+        "rituximab and hyaluronidase/vemurafenib regimen",
+        "vemurafenib plus rituximab and hyaluronidase",
+        "vemurafenib/rituximab and hyaluronidase"
     ],
     "rituximab and hyaluronidase/venetoclax regimen": [
         "rituxan hycela/venclexta",
@@ -171857,6 +172740,13 @@
         "werner syndrome atp-dependent helicase inhibitor amg 436",
         "wrn inhibitor amg 436"
     ],
+    "wrn inhibitor des-1357": [
+        "des 1357",
+        "des-1357",
+        "des1357",
+        "werner syndrome atp-dependent helicase inhibitor des-1357",
+        "wrn inhibitor des-1357"
+    ],
     "wrn inhibitor eik1005": [
         "eik 1005",
         "eik-1005",
@@ -174432,10 +175322,6 @@
     "ziralimumab": [
         "ziralimumab"
     ],
-    "zirconium girentuximab senvedoxam zr-89": [
-        "zirconium (89zr) girentuximab senvedoxam",
-        "zirconium girentuximab senvedoxam zr-89"
-    ],
     "zirconium oxyquinoline zr-89": [
         "zirconium oxyquinoline zr-89"
     ],
@@ -174515,6 +175401,21 @@
         "89zr-tlx250",
         "zirconium zr 89 cg250",
         "zirconium zr 89 girentuximab",
+        "zirconium zr 89-tlx250"
+    ],
+    "zirconium zr 89 girentuximab senvedoxam": [
+        "89zr-dfo-girentuximab",
+        "89zr-dfo-tfp-girentuximab",
+        "89zr-girentuximab",
+        "89zr-tlx250",
+        "tlx250-cdx",
+        "tlx250-px",
+        "zircaix",
+        "zirconium (89zr) girentuximab senvedoxam",
+        "zirconium girentuximab senvedoxam zr-89",
+        "zirconium zr 89 cg250",
+        "zirconium zr 89 girentuximab",
+        "zirconium zr 89 girentuximab senvedoxam",
         "zirconium zr 89-tlx250"
     ],
     "zirconium zr 89 nanocolloidal albumin": [
