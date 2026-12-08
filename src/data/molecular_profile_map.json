@@ -9204,6 +9204,25 @@
     "fgf19 amplification": [
         "fgf19 amplification"
     ],
+    "nras g12d": [
+        "alps4 gly12asp",
+        "alps4 rs121913237",
+        "cmns gly12asp",
+        "cmns rs121913237",
+        "n-ras gly12asp",
+        "n-ras rs121913237",
+        "ncms gly12asp",
+        "ncms rs121913237",
+        "nras g12d",
+        "nras gly12asp",
+        "nras rs121913237",
+        "nras1 gly12asp",
+        "nras1 rs121913237",
+        "ns6 gly12asp",
+        "ns6 rs121913237",
+        "rald1 gly12asp",
+        "rald1 rs121913237"
+    ],
     "nfkbia underexpression": [
         "nfkbia underexpression"
     ],
@@ -12377,25 +12396,6 @@
         "vhl pro59fs",
         "vhl1 c.173_174insc",
         "vhl1 pro59fs"
-    ],
-    "nras g12d": [
-        "alps4 gly12asp",
-        "alps4 rs121913237",
-        "cmns gly12asp",
-        "cmns rs121913237",
-        "n-ras gly12asp",
-        "n-ras rs121913237",
-        "ncms gly12asp",
-        "ncms rs121913237",
-        "nras g12d",
-        "nras gly12asp",
-        "nras rs121913237",
-        "nras1 gly12asp",
-        "nras1 rs121913237",
-        "ns6 gly12asp",
-        "ns6 rs121913237",
-        "rald1 gly12asp",
-        "rald1 rs121913237"
     ],
     "nras g12c": [
         "alps4 gly12cys",
@@ -41889,5 +41889,17 @@
     ],
     "flt3 p738s": [
         "flt3 p738s"
+    ],
+    "sf3b1 r625c": [
+        "sf3b1 r625c"
+    ],
+    "sf3b1 r625h": [
+        "sf3b1 r625h"
+    ],
+    "sf3b1  r625l": [
+        "sf3b1  r625l"
+    ],
+    "sf3b1 r625g": [
+        "sf3b1 r625g"
     ]
 }
