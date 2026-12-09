@@ -3761,6 +3761,33 @@
     "nrg1 expression": [
         "nrg1 expression"
     ],
+    "fgfr3 y373c": [
+        "ach rs121913485",
+        "ach tyr373cys",
+        "ach tyr375cys",
+        "ach y375c",
+        "cd333 rs121913485",
+        "cd333 tyr373cys",
+        "cd333 tyr375cys",
+        "cd333 y375c",
+        "cek2 rs121913485",
+        "cek2 tyr373cys",
+        "cek2 tyr375cys",
+        "cek2 y375c",
+        "fgfr3 rs121913485",
+        "fgfr3 tyr373cys",
+        "fgfr3 tyr375cys",
+        "fgfr3 y373c",
+        "fgfr3 y375c",
+        "hsfgfr3ex rs121913485",
+        "hsfgfr3ex tyr373cys",
+        "hsfgfr3ex tyr375cys",
+        "hsfgfr3ex y375c",
+        "jtk4 rs121913485",
+        "jtk4 tyr373cys",
+        "jtk4 tyr375cys",
+        "jtk4 y375c"
+    ],
     "ereg": [
         "ep",
         "epr",
@@ -4136,33 +4163,6 @@
     ],
     "ccne1 amplification": [
         "ccne1 amplification"
-    ],
-    "fgfr3 y373c": [
-        "ach rs121913485",
-        "ach tyr373cys",
-        "ach tyr375cys",
-        "ach y375c",
-        "cd333 rs121913485",
-        "cd333 tyr373cys",
-        "cd333 tyr375cys",
-        "cd333 y375c",
-        "cek2 rs121913485",
-        "cek2 tyr373cys",
-        "cek2 tyr375cys",
-        "cek2 y375c",
-        "fgfr3 rs121913485",
-        "fgfr3 tyr373cys",
-        "fgfr3 tyr375cys",
-        "fgfr3 y373c",
-        "fgfr3 y375c",
-        "hsfgfr3ex rs121913485",
-        "hsfgfr3ex tyr373cys",
-        "hsfgfr3ex tyr375cys",
-        "hsfgfr3ex y375c",
-        "jtk4 rs121913485",
-        "jtk4 tyr373cys",
-        "jtk4 tyr375cys",
-        "jtk4 y375c"
     ],
     "h3c2": [
         "h3/l",
@@ -41901,5 +41901,14 @@
     ],
     "sf3b1 r625g": [
         "sf3b1 r625g"
+    ],
+    "tmb exonic high": [
+        "tmb exonic high"
+    ],
+    "tmb intronic high": [
+        "tmb intronic high"
+    ],
+    "tmb intergenic high": [
+        "tmb intergenic high"
     ]
 }
