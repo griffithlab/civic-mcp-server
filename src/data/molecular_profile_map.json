@@ -9413,6 +9413,27 @@
         "hsfgfr3ex asn540lys",
         "jtk4 asn540lys"
     ],
+    "fgfr3 a391e": [
+        "ach a393e",
+        "ach ala391glu",
+        "ach ala393glu",
+        "cd333 a393e",
+        "cd333 ala391glu",
+        "cd333 ala393glu",
+        "cek2 a393e",
+        "cek2 ala391glu",
+        "cek2 ala393glu",
+        "fgfr3 a391e",
+        "fgfr3 a393e",
+        "fgfr3 ala391glu",
+        "fgfr3 ala393glu",
+        "hsfgfr3ex a393e",
+        "hsfgfr3ex ala391glu",
+        "hsfgfr3ex ala393glu",
+        "jtk4 a393e",
+        "jtk4 ala391glu",
+        "jtk4 ala393glu"
+    ],
     "alk v1180l": [
         "alk v1180l"
     ],
@@ -11339,27 +11360,6 @@
     ],
     "pik3ca k966e": [
         "pik3ca k966e"
-    ],
-    "fgfr3 a391e": [
-        "ach a393e",
-        "ach ala391glu",
-        "ach ala393glu",
-        "cd333 a393e",
-        "cd333 ala391glu",
-        "cd333 ala393glu",
-        "cek2 a393e",
-        "cek2 ala391glu",
-        "cek2 ala393glu",
-        "fgfr3 a391e",
-        "fgfr3 a393e",
-        "fgfr3 ala391glu",
-        "fgfr3 ala393glu",
-        "hsfgfr3ex a393e",
-        "hsfgfr3ex ala391glu",
-        "hsfgfr3ex ala393glu",
-        "jtk4 a393e",
-        "jtk4 ala391glu",
-        "jtk4 ala393glu"
     ],
     "scp2::ntrk1": [
         "scp2-ntrk1",
