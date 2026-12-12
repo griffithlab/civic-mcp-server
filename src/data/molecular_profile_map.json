@@ -1813,6 +1813,14 @@
     "fgfr3 mutation": [
         "fgfr3 mutation"
     ],
+    "kmt2a::afdn": [
+        "kmt2a-afdn",
+        "kmt2a-mllt4",
+        "kmt2a::afdn",
+        "kmt2a::afdn fusion",
+        "mll-af6",
+        "mll::af6"
+    ],
     "egfr viii": [
         "egfr viii"
     ],
@@ -32905,14 +32913,6 @@
     ],
     "pten g127e": [
         "pten g127e"
-    ],
-    "kmt2a::afdn": [
-        "kmt2a-afdn",
-        "kmt2a-mllt4",
-        "kmt2a::afdn",
-        "kmt2a::afdn fusion",
-        "mll-af6",
-        "mll::af6"
     ],
     "kmt2a::mllt10": [
         "kmt2a-af10",
