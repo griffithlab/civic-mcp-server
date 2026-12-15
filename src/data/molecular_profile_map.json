@@ -1964,6 +1964,15 @@
         "v-abl met370thr",
         "v-abl rs121913457"
     ],
+    "stk11": [
+        "hlkb1",
+        "lkb1",
+        "pjs",
+        "stk11"
+    ],
+    "stk11 mutation": [
+        "stk11 mutation"
+    ],
     "mgmt underexpression": [
         "mgmt underexpression"
     ],
@@ -2513,15 +2522,6 @@
     ],
     "u2af1 q157p/r": [
         "u2af1 q157p/r"
-    ],
-    "stk11": [
-        "hlkb1",
-        "lkb1",
-        "pjs",
-        "stk11"
-    ],
-    "stk11 mutation": [
-        "stk11 mutation"
     ],
     "ugt1a1": [
         "biliqtl1",
@@ -20069,6 +20069,10 @@
     ],
     "fgfr4 g665e": [
         "fgfr4 g665e"
+    ],
+    "fanci::ntrk3": [
+        "fanci::ntrk3",
+        "fanci::ntrk3 fusion"
     ],
     "sf3b1 k666n": [
         "hsh155 lys666asn",
