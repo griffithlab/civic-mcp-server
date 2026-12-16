@@ -141,6 +141,22 @@
         "tbrs arg882",
         "tbrs r693"
     ],
+    "brca2": [
+        "brca2",
+        "brcc2",
+        "brovca2",
+        "facd",
+        "fad",
+        "fad1",
+        "fancd",
+        "fancd1",
+        "glm3",
+        "pnca2",
+        "xrcc11"
+    ],
+    "brca2 mutation": [
+        "brca2 mutation"
+    ],
     "pik3ca": [
         "ccm4",
         "clapo",
@@ -172,22 +188,6 @@
     ],
     "brca1 mutation": [
         "brca1 mutation"
-    ],
-    "brca2": [
-        "brca2",
-        "brcc2",
-        "brovca2",
-        "facd",
-        "fad",
-        "fad1",
-        "fancd",
-        "fancd1",
-        "glm3",
-        "pnca2",
-        "xrcc11"
-    ],
-    "brca2 mutation": [
-        "brca2 mutation"
     ],
     "braf v600": [
         "b-raf val600",
@@ -9211,6 +9211,21 @@
     ],
     "fgf19 amplification": [
         "fgf19 amplification"
+    ],
+    "fgf4": [
+        "fgf-4",
+        "fgf4",
+        "hbgf-4",
+        "hst",
+        "hst-1",
+        "hstf-1",
+        "hstf1",
+        "k-fgf",
+        "kfgf",
+        "srtd22"
+    ],
+    "fgf4 amplification": [
+        "fgf4 amplification"
     ],
     "nras g12d": [
         "alps4 gly12asp",
@@ -41410,21 +41425,6 @@
     ],
     "pold1 loss": [
         "pold1 loss"
-    ],
-    "fgf4": [
-        "fgf-4",
-        "fgf4",
-        "hbgf-4",
-        "hst",
-        "hst-1",
-        "hstf-1",
-        "hstf1",
-        "k-fgf",
-        "kfgf",
-        "srtd22"
-    ],
-    "fgf4 amplification": [
-        "fgf4 amplification"
     ],
     "fgf4 overexpression": [
         "fgf4 overexpression"
