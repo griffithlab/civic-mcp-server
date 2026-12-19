@@ -1304,6 +1304,17 @@
         "pdgfra rearrangement",
         "v::pdgfra"
     ],
+    "fgfr3": [
+        "ach",
+        "cd333",
+        "cek2",
+        "fgfr3",
+        "hsfgfr3ex",
+        "jtk4"
+    ],
+    "fgfr3 mutation": [
+        "fgfr3 mutation"
+    ],
     "rrm1": [
         "peob6",
         "r1",
@@ -1802,17 +1813,6 @@
     "foxl2 c134w": [
         "foxl2 c134w"
     ],
-    "fgfr3": [
-        "ach",
-        "cd333",
-        "cek2",
-        "fgfr3",
-        "hsfgfr3ex",
-        "jtk4"
-    ],
-    "fgfr3 mutation": [
-        "fgfr3 mutation"
-    ],
     "kmt2a::afdn": [
         "kmt2a-afdn",
         "kmt2a-mllt4",
@@ -2181,6 +2181,21 @@
     "areg expression": [
         "areg expression"
     ],
+    "fgfr3 r248c": [
+        "ach arg248cys",
+        "ach rs121913482",
+        "cd333 arg248cys",
+        "cd333 rs121913482",
+        "cek2 arg248cys",
+        "cek2 rs121913482",
+        "fgfr3 arg248cys",
+        "fgfr3 r248c",
+        "fgfr3 rs121913482",
+        "hsfgfr3ex arg248cys",
+        "hsfgfr3ex rs121913482",
+        "jtk4 arg248cys",
+        "jtk4 rs121913482"
+    ],
     "pcm1::jak2": [
         "pcm1-jak2",
         "pcm1::jak2",
@@ -2237,21 +2252,6 @@
         "mrd19 thr41ala",
         "nedsdv rs121913412",
         "nedsdv thr41ala"
-    ],
-    "fgfr3 r248c": [
-        "ach arg248cys",
-        "ach rs121913482",
-        "cd333 arg248cys",
-        "cd333 rs121913482",
-        "cek2 arg248cys",
-        "cek2 rs121913482",
-        "fgfr3 arg248cys",
-        "fgfr3 r248c",
-        "fgfr3 rs121913482",
-        "hsfgfr3ex arg248cys",
-        "hsfgfr3ex rs121913482",
-        "jtk4 arg248cys",
-        "jtk4 rs121913482"
     ],
     "ctnnb1 exon 3 mutation": [
         "ctnnb1 exon 3 mutation"
@@ -2840,6 +2840,33 @@
         "flt3 asp835",
         "flt3 d835",
         "stk1 asp835"
+    ],
+    "fgfr3 y373c": [
+        "ach rs121913485",
+        "ach tyr373cys",
+        "ach tyr375cys",
+        "ach y375c",
+        "cd333 rs121913485",
+        "cd333 tyr373cys",
+        "cd333 tyr375cys",
+        "cd333 y375c",
+        "cek2 rs121913485",
+        "cek2 tyr373cys",
+        "cek2 tyr375cys",
+        "cek2 y375c",
+        "fgfr3 rs121913485",
+        "fgfr3 tyr373cys",
+        "fgfr3 tyr375cys",
+        "fgfr3 y373c",
+        "fgfr3 y375c",
+        "hsfgfr3ex rs121913485",
+        "hsfgfr3ex tyr373cys",
+        "hsfgfr3ex tyr375cys",
+        "hsfgfr3ex y375c",
+        "jtk4 rs121913485",
+        "jtk4 tyr373cys",
+        "jtk4 tyr375cys",
+        "jtk4 y375c"
     ],
     "brd4::nutm1": [
         "brd4-nutm1",
@@ -3772,33 +3799,6 @@
     ],
     "nrg1 expression": [
         "nrg1 expression"
-    ],
-    "fgfr3 y373c": [
-        "ach rs121913485",
-        "ach tyr373cys",
-        "ach tyr375cys",
-        "ach y375c",
-        "cd333 rs121913485",
-        "cd333 tyr373cys",
-        "cd333 tyr375cys",
-        "cd333 y375c",
-        "cek2 rs121913485",
-        "cek2 tyr373cys",
-        "cek2 tyr375cys",
-        "cek2 y375c",
-        "fgfr3 rs121913485",
-        "fgfr3 tyr373cys",
-        "fgfr3 tyr375cys",
-        "fgfr3 y373c",
-        "fgfr3 y375c",
-        "hsfgfr3ex rs121913485",
-        "hsfgfr3ex tyr373cys",
-        "hsfgfr3ex tyr375cys",
-        "hsfgfr3ex y375c",
-        "jtk4 rs121913485",
-        "jtk4 tyr373cys",
-        "jtk4 tyr375cys",
-        "jtk4 y375c"
     ],
     "ereg": [
         "ep",
@@ -6806,6 +6806,39 @@
         "ret cys609tyr",
         "ret-ele1 cys609tyr"
     ],
+    "fgfr3 k650e": [
+        "ach k652e",
+        "ach lys650glu",
+        "ach lys652glu",
+        "ach rs78311289",
+        "ach tdii",
+        "cd333 k652e",
+        "cd333 lys650glu",
+        "cd333 lys652glu",
+        "cd333 rs78311289",
+        "cd333 tdii",
+        "cek2 k652e",
+        "cek2 lys650glu",
+        "cek2 lys652glu",
+        "cek2 rs78311289",
+        "cek2 tdii",
+        "fgfr3 k650e",
+        "fgfr3 k652e",
+        "fgfr3 lys650glu",
+        "fgfr3 lys652glu",
+        "fgfr3 rs78311289",
+        "fgfr3 tdii",
+        "hsfgfr3ex k652e",
+        "hsfgfr3ex lys650glu",
+        "hsfgfr3ex lys652glu",
+        "hsfgfr3ex rs78311289",
+        "hsfgfr3ex tdii",
+        "jtk4 k652e",
+        "jtk4 lys650glu",
+        "jtk4 lys652glu",
+        "jtk4 rs78311289",
+        "jtk4 tdii"
+    ],
     "egfr gain-of-function": [
         "egfr activating mutation",
         "egfr gain-of-function",
@@ -9363,6 +9396,27 @@
         "jtk4 val443met",
         "jtk4 val555met"
     ],
+    "fgfr3 k508m": [
+        "ach k510m",
+        "ach lys508met",
+        "ach lys510met",
+        "cd333 k510m",
+        "cd333 lys508met",
+        "cd333 lys510met",
+        "cek2 k510m",
+        "cek2 lys508met",
+        "cek2 lys510met",
+        "fgfr3 k508m",
+        "fgfr3 k510m",
+        "fgfr3 lys508met",
+        "fgfr3 lys510met",
+        "hsfgfr3ex k510m",
+        "hsfgfr3ex lys508met",
+        "hsfgfr3ex lys510met",
+        "jtk4 k510m",
+        "jtk4 lys508met",
+        "jtk4 lys510met"
+    ],
     "npm1 w288fs": [
         "b23 npm1-a",
         "b23 rs587776806",
@@ -9866,60 +9920,6 @@
     ],
     "tubb3 expression": [
         "tubb3 expression"
-    ],
-    "fgfr3 k650e": [
-        "ach k652e",
-        "ach lys650glu",
-        "ach lys652glu",
-        "ach rs78311289",
-        "ach tdii",
-        "cd333 k652e",
-        "cd333 lys650glu",
-        "cd333 lys652glu",
-        "cd333 rs78311289",
-        "cd333 tdii",
-        "cek2 k652e",
-        "cek2 lys650glu",
-        "cek2 lys652glu",
-        "cek2 rs78311289",
-        "cek2 tdii",
-        "fgfr3 k650e",
-        "fgfr3 k652e",
-        "fgfr3 lys650glu",
-        "fgfr3 lys652glu",
-        "fgfr3 rs78311289",
-        "fgfr3 tdii",
-        "hsfgfr3ex k652e",
-        "hsfgfr3ex lys650glu",
-        "hsfgfr3ex lys652glu",
-        "hsfgfr3ex rs78311289",
-        "hsfgfr3ex tdii",
-        "jtk4 k652e",
-        "jtk4 lys650glu",
-        "jtk4 lys652glu",
-        "jtk4 rs78311289",
-        "jtk4 tdii"
-    ],
-    "fgfr3 k508m": [
-        "ach k510m",
-        "ach lys508met",
-        "ach lys510met",
-        "cd333 k510m",
-        "cd333 lys508met",
-        "cd333 lys510met",
-        "cek2 k510m",
-        "cek2 lys508met",
-        "cek2 lys510met",
-        "fgfr3 k508m",
-        "fgfr3 k510m",
-        "fgfr3 lys508met",
-        "fgfr3 lys510met",
-        "hsfgfr3ex k510m",
-        "hsfgfr3ex lys508met",
-        "hsfgfr3ex lys510met",
-        "jtk4 k510m",
-        "jtk4 lys508met",
-        "jtk4 lys510met"
     ],
     "erbb2 d769y": [
         "c-erb-2 asp739tyr",
@@ -41921,5 +41921,14 @@
     ],
     "keap1 r470c": [
         "keap1 r470c"
+    ],
+    "alk l1198h": [
+        "alk l1198h"
+    ],
+    "alk f1174i": [
+        "alk f1174i"
+    ],
+    "alk l1256f": [
+        "alk l1256f"
     ]
 }
