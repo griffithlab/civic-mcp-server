@@ -9264,6 +9264,17 @@
     "fgf4 amplification": [
         "fgf4 amplification"
     ],
+    "setdb1": [
+        "eset",
+        "h3-k9-hmtase4",
+        "kg1t",
+        "kmt1e",
+        "setdb1",
+        "tdrd21"
+    ],
+    "setdb1 amplification": [
+        "setdb1 amplification"
+    ],
     "nras g12d": [
         "alps4 gly12asp",
         "alps4 rs121913237",
@@ -11939,6 +11950,9 @@
         "h3f3a g34",
         "h3f3a gly34",
         "h3f3a gly35"
+    ],
+    "setdb1 loss-of-function": [
+        "setdb1 loss-of-function"
     ],
     "fgfr2::tacc3": [
         "fgfr2-tacc3",
@@ -41714,20 +41728,6 @@
     "sdhb c189r": [
         "sdhb c189r"
     ],
-    "setdb1": [
-        "eset",
-        "h3-k9-hmtase4",
-        "kg1t",
-        "kmt1e",
-        "setdb1",
-        "tdrd21"
-    ],
-    "setdb1 amplification": [
-        "setdb1 amplification"
-    ],
-    "setdb1 loss-of-function": [
-        "setdb1 loss-of-function"
-    ],
     "nsd2 e1099k": [
         "nsd2 e1099k"
     ],
@@ -42027,5 +42027,16 @@
     ],
     "h3c3 r3c": [
         "h3c3 r3c"
+    ],
+    "tasor": [
+        "c3orf63",
+        "fam208a",
+        "rap140",
+        "se89-1",
+        "tasor",
+        "tasor1"
+    ],
+    "tasor loss-of-function": [
+        "tasor loss-of-function"
     ]
 }
