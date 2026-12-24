@@ -5219,9 +5219,6 @@
         "pleuropulmonary blastoma familial tumor susceptibility syndrome",
         "ppb familial tumor susceptibility syndrome"
     ],
-    "diffuse hemispheric glioma, h3 g34-mutant": [
-        "diffuse hemispheric glioma, h3 g34-mutant"
-    ],
     "doid:0080202": [
         "adenocystic carcinoma",
         "adenocystic carcinomas",
@@ -5368,6 +5365,9 @@
         "diffuse astrocytoma, myb- or mybl1-altered"
     ],
     "diffuse glioma, h3 g34 mutant": [
+        "diffuse glioma, h3 g34 mutant"
+    ],
+    "diffuse hemispheric glioma, h3 g34-mutant": [
         "dhg, h3 g34-mutant",
         "diffuse glioma, h3 g34 mutant",
         "diffuse hemispheric glioma, h3 g34-mutant",
