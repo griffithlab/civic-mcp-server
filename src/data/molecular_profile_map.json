@@ -42038,5 +42038,21 @@
     ],
     "tasor loss-of-function": [
         "tasor loss-of-function"
+    ],
+    "crebbp::bcorl1": [
+        "crebbp::bcorl1",
+        "crebbp::bcorl1 fusion"
+    ],
+    "pde3a::ntrk2": [
+        "pde3a::ntrk2",
+        "pde3a::ntrk2 fusion"
+    ],
+    "nacc2::ntrk2": [
+        "nacc2::ntrk2",
+        "nacc2::ntrk2 fusion"
+    ],
+    "myo5a::ntrk3": [
+        "myo5a::ntrk3",
+        "myo5a::ntrk3 fusion"
     ]
 }
