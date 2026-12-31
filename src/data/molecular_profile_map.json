@@ -6317,6 +6317,13 @@
     "smarca4 inactivating mutation": [
         "smarca4 inactivating mutation"
     ],
+    "alk i1171n": [
+        "alk i1171n",
+        "alk rs1057519698",
+        "alk1 rs1057519698",
+        "cd246 rs1057519698",
+        "nblst3 rs1057519698"
+    ],
     "kras g13": [
         "'c-k-ras gly13",
         "c-k-ras gly13",
@@ -7738,13 +7745,6 @@
         "vhl1 c.227_228insc",
         "vhl1 c.227insc",
         "vhl1 f76fs"
-    ],
-    "alk i1171n": [
-        "alk i1171n",
-        "alk rs1057519698",
-        "alk1 rs1057519698",
-        "cd246 rs1057519698",
-        "nblst3 rs1057519698"
     ],
     "kit mutation": [
         "kit mutation"
@@ -17324,6 +17324,9 @@
     "raf1 s257l": [
         "raf1 s257l"
     ],
+    "alk f1174i": [
+        "alk f1174i"
+    ],
     "ccnd2 promoter demethylation": [
         "ccnd2 promoter demethylation"
     ],
@@ -18949,6 +18952,12 @@
         "cd74-pdgfrb",
         "cd74::pdgfrb",
         "cd74::pdgfrb fusion"
+    ],
+    "alk l1198h": [
+        "alk l1198h"
+    ],
+    "alk l1256f": [
+        "alk l1256f"
     ],
     "tp53 c238y": [
         "bcc7 cys238tyr",
@@ -41921,15 +41930,6 @@
     ],
     "keap1 r470c": [
         "keap1 r470c"
-    ],
-    "alk l1198h": [
-        "alk l1198h"
-    ],
-    "alk f1174i": [
-        "alk f1174i"
-    ],
-    "alk l1256f": [
-        "alk l1256f"
     ],
     "h3c2 n109n": [
         "h3c2 n109n"
